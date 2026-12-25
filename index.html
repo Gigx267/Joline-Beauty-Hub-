@@ -58,10 +58,10 @@
     </script>
 
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Plus Jakarta Sans, Oswald (Condensed Editorial), Cormorant Garamond (Quote Serif) -->
+    <!-- Google Fonts: Puffy display, delicate serif & crisp sans-serif UI -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Oswald:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Fredoka:wght@600;700&family=Oswald:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
@@ -500,131 +500,170 @@
         100% Authentic US • UK • Korean Beauty &nbsp;|&nbsp; UK Delivery &nbsp;|&nbsp; Nationwide Dispatch
     </div>
 
-    <header class="sticky top-0 z-40 px-3 sm:px-6 pt-3">
-        <nav class="nav-sophisticated max-w-7xl mx-auto rounded-full px-4 sm:px-7 py-3 flex items-center justify-between">
-            <!-- Brand -->
-            <a href="index.html" class="flex items-center gap-2.5 shrink-0 group" aria-label="Joline Beauty HUB Home">
-                <span class="text-2xl sm:text-3xl font-extrabold tracking-tighter text-rosePrimary leading-none transition-transform duration-300 group-hover:scale-105">joline<span class="text-ink">.</span></span>
-                <span class="hidden lg:inline-block text-[10px] font-condensed uppercase tracking-widest text-inkMuted border-l border-roseLine pl-3">Wholesale Beauty Hub</span>
+    <style>
+        :root { --midnight:#24163d; --lavender:#ddd8ff; --periwinkle:#8d86dc; --bubblegum:#ef6d9f; --orange:#f5a45d; }
+        .cozy-shell { background: radial-gradient(circle at 82% 18%, rgba(255,255,255,.78), transparent 22%), linear-gradient(135deg,#f6f3ff 0%,#e8e6ff 48%,#fff0f7 100%); min-height: 760px; }
+        .floating-nav { background:rgba(255,255,255,.72); border:1px solid rgba(255,255,255,.85); box-shadow:0 16px 38px rgba(84,71,150,.13), inset 0 1px 0 white; backdrop-filter:blur(22px); }
+        .left-orbit-nav { box-shadow:0 18px 38px rgba(79,66,145,.16), inset 0 1px 0 white; }
+        .hero-3d-title { font-family:'Plus Jakarta Sans',sans-serif; font-size:clamp(3.6rem,7vw,7.4rem); line-height:.82; letter-spacing:-.075em; color:var(--midnight); text-shadow:0 7px 0 rgba(255,255,255,.92),0 15px 28px rgba(94,79,165,.18); }
+        .hero-3d-title .accent { color:var(--bubblegum); text-shadow:0 6px 0 #ffdbe8,0 14px 24px rgba(210,86,139,.22); }
+        .hero-serif { font-family:'Cormorant Garamond',Georgia,serif; }
+        .pink-cta { box-shadow:0 14px 28px rgba(224,91,150,.28), inset 0 1px 0 rgba(255,255,255,.55); }
+        .mascot-stage { position:relative; width:min(32vw,430px); aspect-ratio:1; margin:auto; }
+        .orbit { position:absolute; inset:8%; border:2px solid rgba(255,255,255,.82); border-radius:50%; box-shadow:0 0 28px rgba(143,132,220,.28), inset 0 0 22px rgba(255,255,255,.8); }
+        .orbit.one { animation:orbitSpin 18s linear infinite; transform:rotate(-12deg) scale(.92); }
+        .orbit.two { inset:17%; border-style:dashed; border-color:rgba(239,109,159,.38); animation:orbitSpin 14s linear infinite reverse; }
+        .orbit-dot { position:absolute; width:18px; height:18px; border-radius:50%; background:var(--orange); box-shadow:0 7px 14px rgba(245,164,93,.35); top:-9px; left:50%; }
+        .mascot-image { position:absolute; z-index:3; inset:18% 15% 7%; width:70%; height:75%; object-fit:cover; border-radius:48% 48% 42% 42%; border:8px solid rgba(255,255,255,.72); box-shadow:0 28px 38px rgba(75,60,142,.22), inset 0 -12px 18px rgba(216,181,205,.28); animation:mascotFloat 5s ease-in-out infinite; }
+        .pink-stat { box-shadow:0 18px 34px rgba(223,87,145,.28), inset 0 1px 0 rgba(255,255,255,.5); }
+        .metric-glass { background:rgba(255,255,255,.70); border:1px solid rgba(255,255,255,.84); box-shadow:0 22px 48px rgba(76,64,145,.16), inset 0 1px 0 white; backdrop-filter:blur(22px); }
+        .metric-icon { box-shadow:0 10px 18px rgba(99,83,170,.16), inset 0 1px 0 white; }
+        @keyframes orbitSpin { to { transform:rotate(348deg) scale(.92); } }
+        @keyframes mascotFloat { 50% { transform:translateY(-14px) rotate(2deg); } }
+        @media(max-width:767px){ .cozy-shell{min-height:720px}.hero-3d-title{font-size:3.25rem}.mascot-stage{width:280px}.left-orbit-nav{display:none}.floating-nav{border-radius:1.6rem}.pink-stat{right:-.25rem} }
+        @media(prefers-reduced-motion:reduce){ .mascot-image,.orbit{animation:none!important} }
+    </style>
+
+    <!-- Vertical floating icon rail -->
+    <aside class="left-orbit-nav fixed left-4 top-1/2 z-30 hidden -translate-y-1/2 flex-col gap-2 rounded-full border border-white/80 bg-white/70 p-2 backdrop-blur-xl lg:flex" aria-label="Quick navigation">
+        <a href="index.html" class="flex h-10 w-10 items-center justify-center rounded-full bg-[#24163d] text-white shadow-lg" title="Home"><i class="fa-solid fa-house text-xs"></i></a>
+        <a href="shop.html" class="flex h-10 w-10 items-center justify-center rounded-full text-[#71658e] transition hover:bg-[#ff83ad] hover:text-white" title="Shop"><i class="fa-solid fa-bag-shopping text-xs"></i></a>
+        <a href="Blog.html" class="flex h-10 w-10 items-center justify-center rounded-full text-[#71658e] transition hover:bg-[#ff83ad] hover:text-white" title="Routines"><i class="fa-solid fa-wand-magic-sparkles text-xs"></i></a>
+        <button onclick="openInquiryModal()" class="flex h-10 w-10 items-center justify-center rounded-full text-[#71658e] transition hover:bg-[#f5a45d] hover:text-white" title="Inquiry"><i class="fa-solid fa-envelope text-xs"></i></button>
+    </aside>
+
+    <header class="sticky top-0 z-40 px-3 pt-3 sm:px-6 lg:pl-20">
+        <nav class="floating-nav mx-auto flex max-w-7xl items-center justify-between rounded-full px-4 py-3 sm:px-6">
+            <a href="index.html" class="flex shrink-0 items-center gap-2" aria-label="Joline Beauty HUB Home">
+                <span class="text-2xl font-extrabold tracking-tighter text-[#ef6d9f] sm:text-3xl">joline<span class="text-[#24163d]">.</span></span>
             </a>
 
-            <!-- Desktop Links -->
-            <div class="hidden md:flex items-center gap-8 text-xs font-medium text-inkMuted">
-                <a href="about.html" class="nav-link-sophisticated">About</a>
-                <a href="shop.html" class="nav-link-sophisticated">Shop</a>
-                <a href="Blog.html" class="nav-link-sophisticated">Routine</a>
-                <a href="shop.html" class="nav-link-sophisticated">Skin Care</a>
-                <a href="Blog.html" class="nav-link-sophisticated">Make Up</a>
+            <div class="hidden items-center gap-7 text-xs font-semibold text-[#71658e] md:flex">
+                <a href="about.html" class="transition hover:text-[#ef6d9f]">About</a>
+                <a href="shop.html" class="transition hover:text-[#ef6d9f]">Shop</a>
+                <a href="Blog.html" class="transition hover:text-[#ef6d9f]">Routines</a>
+                <a href="shop.html" class="transition hover:text-[#ef6d9f]">Make up</a>
             </div>
 
-            <!-- Right Actions -->
-            <div class="flex items-center gap-2 sm:gap-3">
-                <!-- Retail / Wholesale Switch -->
-                <button onclick="togglePricingMode()" aria-label="Toggle Retail or Wholesale pricing"
-                        class="relative flex items-center bg-blushCard border border-roseLine rounded-full p-0.5 w-[142px] sm:w-[164px] h-8 cursor-pointer select-none shadow-inner">
-                    <span id="toggleThumb" class="toggle-thumb absolute top-0.5 left-0.5 w-[calc(50%-2px)] h-[calc(100%-4px)] bg-rosePrimary rounded-full shadow-sm transition-transform duration-300"></span>
-                    <span id="labelRetail" class="relative z-10 w-1/2 text-center text-[10px] font-condensed uppercase tracking-wider font-semibold text-white transition-colors duration-300">Retail</span>
-                    <span id="labelWholesale" class="relative z-10 w-1/2 text-center text-[10px] font-condensed uppercase tracking-wider font-semibold text-ink transition-colors duration-300">Wholesale</span>
+            <div class="flex items-center gap-2">
+                <button onclick="togglePricingMode()" aria-label="Toggle Retail or Wholesale pricing" class="relative flex h-9 w-[134px] items-center rounded-full border border-white bg-[#f1efff] p-0.5 shadow-inner sm:w-[154px]">
+                    <span id="toggleThumb" class="toggle-thumb absolute left-0.5 top-0.5 h-[calc(100%-4px)] w-[calc(50%-2px)] rounded-full bg-[#ef6d9f] shadow-md transition-transform duration-300"></span>
+                    <span id="labelRetail" class="relative z-10 w-1/2 text-center text-[9px] font-bold uppercase tracking-wider text-white">Retail</span>
+                    <span id="labelWholesale" class="relative z-10 w-1/2 text-center text-[9px] font-bold uppercase tracking-wider text-[#71658e]">Wholesale</span>
                 </button>
-
-                <!-- Search trigger -->
-                <button onclick="focusSearch()" title="Search Catalog" aria-label="Search Catalog" class="hidden sm:flex w-9 h-9 rounded-full bg-blushCanvas border border-roseLine items-center justify-center text-ink hover:border-rosePrimary hover:text-rosePrimary transition-all duration-300 hover:scale-105">
-                    <i class="fa-solid fa-magnifying-glass text-xs"></i>
+                <button onclick="focusSearch()" title="Search Catalog" aria-label="Search Catalog" class="hidden h-9 w-9 items-center justify-center rounded-full border border-white bg-white/70 text-[#24163d] shadow-sm sm:flex"><i class="fa-solid fa-magnifying-glass text-xs"></i></button>
+                <button onclick="openCart()" aria-label="Open Shopping Bag" class="relative flex h-9 items-center gap-2 rounded-full bg-[#24163d] px-3.5 text-xs font-bold text-white shadow-lg">
+                    <i class="fa-solid fa-bag-shopping"></i><span class="hidden sm:inline">Bag</span><span id="cartCount" class="flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-[#ef6d9f] px-1 text-[9px]">0</span>
                 </button>
-
-                <!-- Bag Button -->
-                <button onclick="openCart()" aria-label="Open Shopping Bag" class="relative flex items-center gap-2 px-3.5 py-2 rounded-full bg-ink text-white text-xs font-semibold hover:bg-rosePrimary transition-all duration-300 hover:scale-105 shadow-sm">
-                    <i class="fa-solid fa-bag-shopping text-xs"></i>
-                    <span class="hidden sm:inline">Bag</span>
-                    <span id="cartCount" class="min-w-[18px] h-[18px] px-1 rounded-full bg-rosePrimary text-white text-[10px] font-bold flex items-center justify-center">0</span>
-                </button>
-
-                <!-- Mobile menu button -->
-                <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden w-9 h-9 rounded-full bg-blushCanvas border border-roseLine flex items-center justify-center text-ink transition-all duration-300 active:scale-90">
-                    <i class="fa-solid fa-bars text-xs"></i>
-                </button>
+                <button id="mobileMenuBtn" aria-label="Toggle Menu" class="flex h-9 w-9 items-center justify-center rounded-full border border-white bg-white/70 text-[#24163d] md:hidden"><i class="fa-solid fa-bars text-xs"></i></button>
             </div>
         </nav>
-
-        <!-- Mobile Dropdown — Sophisticated -->
-        <div id="mobileMenu" class="hidden md:hidden max-w-7xl mx-auto mt-2 mobile-menu-sophisticated p-4 space-y-2 text-xs font-medium">
-            <a href="shop.html" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-2xl hover:bg-blushCanvas text-ink transition-colors">Product Catalog</a>
-            <a href="Blog.html" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-2xl hover:bg-blushCanvas text-ink transition-colors">Skin Routine</a>
-            <a href="about.html" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-2xl hover:bg-blushCanvas text-ink transition-colors">About Us</a>
-            <button onclick="closeMobileMenu(); openInquiryModal();" class="w-full text-left px-4 py-3 rounded-2xl bg-blushCard text-rosePrimary font-semibold transition-colors">Wholesale Inquiry</button>
+        <div id="mobileMenu" class="mobile-menu-sophisticated mx-auto mt-2 hidden max-w-7xl space-y-2 p-4 text-xs font-semibold md:hidden">
+            <a href="shop.html" onclick="closeMobileMenu()" class="block rounded-2xl px-4 py-3 text-[#24163d]">Product Catalog</a>
+            <a href="Blog.html" onclick="closeMobileMenu()" class="block rounded-2xl px-4 py-3 text-[#24163d]">Skin Routine</a>
+            <a href="about.html" onclick="closeMobileMenu()" class="block rounded-2xl px-4 py-3 text-[#24163d]">About Us</a>
+            <button onclick="closeMobileMenu(); openInquiryModal();" class="w-full rounded-2xl bg-[#fde7f0] px-4 py-3 text-left text-[#ef6d9f]">Wholesale Inquiry</button>
         </div>
     </header>
 
-    <!-- 2. EDITORIAL HERO SECTION WITH VIDEO BACKGROUND — SUPER COOL ENTRANCE -->
-    <section class="hero-video-wrap pt-10 pb-16 sm:pt-14 sm:pb-24 px-4 sm:px-6">
-        <!-- Background Video -->
-        <video autoplay muted loop playsinline preload="metadata" poster="">
-            <source src="https://www.pexels.com/download/video/8955782/" type="video/mp4">
-            <source src="https://www.pexels.com/download/video/8955782/" type="video/mp4">
+    <!-- 2. HERO -->
+    <section id="hero" class="hero-video-wrap relative flex min-h-[520px] items-center overflow-hidden sm:min-h-[620px]">
+        <video autoplay muted loop playsinline poster="v.mp4">
+            <source src="v.mp4 " type="video/mp4">
         </video>
         <div class="hero-video-overlay"></div>
 
-        <div class="hero-video-content max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
-            <!-- Left Copy -->
-            <div class="lg:col-span-6 space-y-6">
-                <div class="hero-badge-animate inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-sm border border-roseLine shadow-sm hero-glow-pulse">
-                    <span class="w-2 h-2 rounded-full bg-rosePrimary animate-pulse"></span>
-                    <span class="font-condensed uppercase text-[11px] tracking-[0.2em] text-ink">UK's Premier Beauty Vault</span>
-                </div>
-
-                <h1 class="hero-title-animate text-4xl sm:text-6xl xl:text-[64px] font-extrabold tracking-tight text-ink leading-[1.03]">
-                    Bright skin,<br>
-                    <span class="hero-title-accent font-serif-quote italic font-semibold text-rosePrimary hero-shimmer-text">curated</span> for You
-                </h1>
-
-                <p class="hero-desc-animate text-sm sm:text-base text-inkMuted max-w-lg leading-relaxed">
-                    Authentic <strong class="text-ink">US, UK &amp; Korean</strong> Curated authentic skincare, haircare, makeup, and beauty tools at retail &amp; wholesale prices
-                </p>
-
-                <div class="hero-buttons-animate flex flex-wrap items-center gap-3 pt-1">
-                    <a href="shop.html" class="px-7 py-3.5 rounded-full bg-ink text-white text-xs font-semibold uppercase tracking-widest hover:bg-rosePrimary transition-all duration-300 shadow-lg shadow-ink/10 flex items-center gap-2 hover:scale-105 hover:shadow-xl hover:shadow-rosePrimary/20">
-                        Shop Catalog <i class="fa-solid fa-arrow-right text-[11px] transition-transform duration-300 group-hover:translate-x-1"></i>
-                    </a>
-                    <button onclick="switchToModeAndScroll('wholesale')" class="px-7 py-3.5 rounded-full bg-white/90 backdrop-blur-sm border border-roseLine text-ink text-xs font-semibold uppercase tracking-widest hover:border-rosePrimary hover:text-rosePrimary transition-all duration-300 hover:scale-105">
-                        Unlock Wholesale
-                    </button>
-                </div>
-
-                <!-- Trust micro-stats -->
-                <div class="hero-stagger-1 flex items-center gap-5 pt-2 text-[11px] text-inkMuted font-condensed uppercase tracking-widest">
-                    <span><i class="fa-solid fa-shield-halved text-rosePrimary mr-1.5"></i>100% Authentic</span>
-                    <span><i class="fa-solid fa-truck-fast text-rosePrimary mr-1.5"></i>UK Dispatch</span>
-                    <span><i class="fa-solid fa-crown text-rosePrimary mr-1.5"></i>MOQ Tiers</span>
-                </div>
+        <div class="hero-video-content mx-auto w-full max-w-7xl px-5 py-16 sm:px-8 lg:px-12">
+            <div class="hero-badge-animate mb-6 inline-flex items-center gap-2 rounded-full border border-roseLine/70 bg-white/75 px-4 py-2 shadow-sm backdrop-blur-md">
+                <span class="h-2 w-2 animate-pulse rounded-full bg-rosePrimary"></span>
+                <span class="text-[10px] font-condensed font-medium uppercase tracking-[0.22em] text-inkMuted">The Beauty Vault · UK Edition</span>
             </div>
 
-            <!-- Right Editorial Visual Collage -->
-            <div class="lg:col-span-6 relative hero-mobile-visual">
-                <div class="grid grid-cols-12 gap-3 sm:gap-4 items-end">
-                    <div class="hero-visual-left col-span-7 relative rounded-[2rem] overflow-hidden border border-roseLine shadow-xl bg-blushCard aspect-[4/5]">
-                        <img src="https://i.pinimg.com/736x/84/3a/ca/843aca7e5dd5df32cbd69715a8e6d402.jpg"
-                             alt="Editorial Korean glass skin beauty ritual"
-                             class="w-full h-full object-cover" loading="lazy">
-                        <div class="absolute inset-0 bg-gradient-to-t from-ink/50 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-4 left-4 right-4 text-white">
-                            <span class="px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md text-[10px] font-condensed uppercase tracking-widest">Shop Joline</span>
-                            <p class="font-serif-quote italic text-2xl leading-tight mt-1">True luxury isn’t a shelf full of hype—it’s authentic formulas that make your skin whisper back</p>
-                        </div>
-                    </div>
+            <h1 class="hero-title-animate uppercase leading-[0.95] tracking-[-0.02em] sm:text-7xl lg:text-8xl">
+  <span class="puffy-text">Authentic<br>beauty.</span><br>
+  <span class="hero-title-accent font-serif-quote normal-case tracking-[-0.01em]">
+    Curated for you.
+  </span>
+</h1>
+<style>
+/* Light pink glass-effect hero text */
+.puffy-text {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 700;
+  display: inline-block;
 
-                    <div class="col-span-5 space-y-3 sm:space-y-4">
-                        <div class="hero-visual-right rounded-[1.75rem] overflow-hidden border border-roseLine shadow-lg bg-white aspect-square hero-float-card">
-                            <img src="https://i.pinimg.com/736x/fa/3e/aa/fa3eaa85fb7c05cd36977cd5157586b1.jpg"
-                                 alt="COSRX Snail Mucin Essence"
-                                 class="w-full h-full object-cover" loading="lazy">
-                        </div>
-                        <div class="hero-float-card-delay p-4 sm:p-5 rounded-[1.75rem] bg-white/90 backdrop-blur-sm border border-roseLine shadow-lg">
-                            <p class="font-condensed uppercase text-[10px] tracking-widest text-rosePrimary font-semibold">Live Mode</p>
-                            <p class="text-sm font-bold text-ink mt-0.5">Instant MOQ Tiers</p>
-                            <p class="text-[11px] text-inkMuted mt-1 leading-snug">Resellers, spas &amp; salons save automatically inside the bag.</p>
-                        </div>
-                    </div>
-                </div>
+  background: linear-gradient(180deg, #fff 0%, #ffd9ea 42%, #f8a8ca 78%, #ef7bb0 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* Cool glassy shadow with a crisp pink depth */
+  filter: drop-shadow(0 10px 14px rgba(116, 150, 203, 0.38))
+          drop-shadow(0 4px 0 rgba(201, 126, 166, 0.55))
+          drop-shadow(0 0 18px rgba(255, 235, 246, 0.8));
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.72);
+  animation: glassTitleEntrance 1.1s cubic-bezier(.2,.75,.25,1) both;
+}
+
+.hero-title-accent {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 0.62em;
+  display: inline-block;
+  margin-top: 0.12em;
+
+  background: linear-gradient(180deg, #fff6fb 0%, #ffc0da 48%, #f18ab5 82%, #dd6c9e 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  filter: drop-shadow(0 7px 10px rgba(125, 158, 205, 0.32))
+          drop-shadow(0 2px 0 rgba(211, 139, 178, 0.48));
+  -webkit-text-stroke: 0.5px rgba(255, 255, 255, 0.58);
+  animation: glassTitleEntrance 1.1s .16s cubic-bezier(.2,.75,.25,1) both;
+}
+
+@keyframes glassTitleEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scale(.96);
+    filter: blur(10px) drop-shadow(0 0 0 transparent);
+  }
+  55% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .puffy-text,
+  .hero-title-accent {
+    animation: none;
+  }
+}
+ </style> 
+
+            <p class="hero-desc-animate mt-7 max-w-xl text-base leading-relaxed text-inkMuted sm:text-lg">
+                Discover authentic US, UK and Korean skincare, haircare and makeup—softly curated for every kind of glow.
+            </p>
+
+            <div class="hero-buttons-animate mt-8 flex flex-wrap items-center gap-4">
+                <a href="shop.html" class="inline-flex items-center gap-3 rounded-full bg-rosePrimary px-7 py-4 text-xs font-bold uppercase tracking-[0.16em] text-white shadow-[0_14px_30px_rgba(214,51,108,.22)] transition hover:-translate-y-1 hover:bg-roseHover">
+                    Explore the vault <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <button onclick="switchToModeAndScroll('wholesale')" class="inline-flex h-14 w-14 items-center justify-center rounded-full border border-white/90 bg-white/80 text-rosePrimary shadow-lg backdrop-blur-md transition hover:scale-105" aria-label="View wholesale pricing">
+                    <i class="fa-solid fa-play ml-0.5 text-sm"></i>
+                </button>
+            </div>
+
+            <div class="mt-10 flex flex-wrap items-center gap-5 text-[10px] font-bold uppercase tracking-[0.16em] text-inkMuted">
+                <span class="flex items-center gap-2"><i class="fa-solid fa-crown text-rosePrimary"></i> 100% authentic</span>
+                <span class="flex items-center gap-2"><i class="fa-solid fa-truck-fast text-rosePrimary"></i> UK dispatch</span>
+                <span class="flex items-center gap-2"><i class="fa-solid fa-heart text-rosePrimary"></i> Loved by 2k+ glow girls</span>
             </div>
         </div>
     </section>
@@ -638,45 +677,58 @@
         <div class="cloud-orb-elevated cloud-orb-4"></div>
 
         <div class="relative z-10 max-w-7xl mx-auto">
-            <!-- Header & Mode Indicator -->
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-                <div>
-                    <span class="font-condensed uppercase text-xs tracking-[0.22em] text-rosePrimary font-medium">The Vault</span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink mt-1">Curated Product Catalog</h2>
-                    <p class="text-xs text-inkMuted mt-1">
-                        Active pricing: <strong id="catalogModeText" class="text-rosePrimary">Retail (Single Unit)</strong>
-                    </p>
+            <!-- Cozy 3D catalog header -->
+            <div class="relative mb-8 rounded-[2.25rem] border border-white/70 bg-gradient-to-br from-white/65 via-white/35 to-[#ded8ff]/45 backdrop-blur-xl px-5 py-6 sm:px-8 sm:py-8 shadow-[0_24px_60px_rgba(69,57,139,0.14),inset_0_1px_0_rgba(255,255,255,0.9)]">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                    <div class="max-w-2xl">
+                        <span class="inline-flex items-center gap-2 rounded-full border border-white/80 bg-white/55 px-3 py-1.5 font-sans text-[10px] font-bold uppercase tracking-[0.22em] text-[#7668bd] shadow-[0_8px_18px_rgba(105,93,178,0.12)]">
+                            <span class="h-2 w-2 rounded-full bg-[#ff79a8] shadow-[0_0_10px_rgba(255,121,168,0.9)]"></span>
+                            The Vault
+                        </span>
+                        <h2 class="mt-3 text-4xl sm:text-5xl font-black tracking-[-0.055em] text-[#24163d] [text-shadow:0_5px_0_rgba(255,255,255,0.85),0_12px_24px_rgba(105,93,178,0.16)]">
+                            Curated <span class="text-[#ef6d9f]">Beauty</span>
+                        </h2>
+                        <p class="mt-2 text-sm font-medium text-[#71658e]">
+                            Active pricing: <strong id="catalogModeText" class="text-[#ef6d9f]">Retail (Single Unit)</strong>
+                        </p>
+                    </div>
+
+                    <!-- Search Input -->
+                    <div class="relative w-full md:w-80">
+                        <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-[#8175a9] text-xs"></i>
+                        <input id="catalogSearch" type="text" placeholder="Search brand, product, or active..."
+                               class="w-full rounded-full border border-white/90 bg-white/70 py-3 pl-10 pr-4 text-xs text-[#24163d] shadow-[0_10px_24px_rgba(86,75,150,0.12),inset_0_1px_0_white] backdrop-blur-md placeholder:text-[#9a91b1] focus:outline-none focus:border-[#ef86b0] focus:shadow-[0_0_0_5px_rgba(239,109,159,0.12),0_12px_28px_rgba(86,75,150,0.14)] transition-all">
+                    </div>
                 </div>
 
-                <!-- Search Input -->
-                <div class="relative w-full md:w-80">
-                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-inkMuted text-xs"></i>
-                    <input id="catalogSearch" type="text" placeholder="Search brand, product, or active..."
-                           class="w-full pl-10 pr-4 py-2.5 rounded-full bg-white/80 backdrop-blur-sm border border-roseLine text-xs focus:outline-none focus:border-rosePrimary focus:shadow-[0_0_0_4px_rgba(214,51,108,0.08)] transition-all">
+                <!-- Floating live stat -->
+                <div class="absolute right-4 top-4 hidden -translate-y-1/2 rotate-3 rounded-[1.25rem] border border-white/70 bg-gradient-to-br from-[#ff86b1] to-[#ef5f95] px-4 py-3 text-white shadow-[0_14px_30px_rgba(222,80,140,0.28),inset_0_1px_0_rgba(255,255,255,0.55)] sm:block">
+                    <p class="font-sans text-[9px] font-bold uppercase tracking-[0.18em] text-white/80">Live</p>
+                    <p class="mt-0.5 text-lg font-black">Curated picks</p>
                 </div>
             </div>
 
             <!-- Filter Pills -->
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-8 pb-5 border-b border-roseLine/60">
-                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
-                    <span class="font-condensed uppercase text-[10px] tracking-widest text-inkMuted mr-1 shrink-0">Origin:</span>
+            <div class="mb-8 flex flex-col gap-3 rounded-[1.75rem] border border-white/70 bg-white/45 p-3 shadow-[0_14px_35px_rgba(86,75,150,0.10),inset_0_1px_0_rgba(255,255,255,0.85)] backdrop-blur-xl lg:flex-row lg:items-center lg:justify-between">
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 lg:pb-0">
+                    <span class="mr-1 shrink-0 font-sans text-[10px] font-bold uppercase tracking-widest text-[#8175a9]">Origin:</span>
                     <div id="originFilterBar" class="flex items-center gap-2"></div>
                 </div>
-                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
-                    <span class="font-condensed uppercase text-[10px] tracking-widest text-inkMuted mr-1 shrink-0">Category:</span>
+                <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 lg:pb-0">
+                    <span class="mr-1 shrink-0 font-sans text-[10px] font-bold uppercase tracking-widest text-[#8175a9]">Category:</span>
                     <div id="categoryFilterBar" class="flex items-center gap-2"></div>
                 </div>
             </div>
 
             <!-- Grid -->
-            <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+            <div id="productGrid" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div>
 
-            <!-- Empty State -->
-            <div id="emptyState" class="hidden text-center py-16 bg-white/70 backdrop-blur-sm rounded-[2.5rem] border border-dashed border-roseLine shadow-inner">
-                <i class="fa-solid fa-sparkles text-3xl text-rosePrimary/60 mb-3"></i>
-                <h3 class="text-lg font-bold text-ink">No matching beauty items</h3>
-                <p class="text-xs text-inkMuted mt-1 mb-4">Try clearing your search or origin filters.</p>
-                <button onclick="resetFilters()" class="px-5 py-2 rounded-full bg-ink text-white text-xs font-semibold hover:bg-rosePrimary transition-colors">
+            <!-- Glass empty state -->
+            <div id="emptyState" class="hidden rounded-[2.25rem] border border-white/80 bg-white/55 py-16 text-center shadow-[0_18px_45px_rgba(86,75,150,0.12),inset_0_1px_0_white] backdrop-blur-xl">
+                <i class="fa-solid fa-sparkles mb-3 text-3xl text-[#ef6d9f]"></i>
+                <h3 class="text-lg font-bold text-[#24163d]">No matching beauty items</h3>
+                <p class="mt-1 mb-4 text-xs text-[#71658e]">Try clearing your search or origin filters.</p>
+                <button onclick="resetFilters()" class="rounded-full border border-white/70 bg-[#24163d] px-5 py-2.5 text-xs font-bold text-white shadow-[0_10px_22px_rgba(36,22,61,0.20)] transition-all hover:-translate-y-0.5 hover:bg-[#ef6d9f]">
                     Reset All Filters
                 </button>
             </div>
@@ -947,7 +999,7 @@
                 id: 1, name: "Snail Mucin Essence", brand: "COSRX", origin: "KR", category: "Skincare",
                 retail: 19.50, wholesale: 13.50, moq: 6, spec: "96% Mucin",
                 component: "Snail Secretion Filtrate", capability: "Repairs dull skin barrier & delivers lasting glass-skin hydration.",
-                img: "./p1.jpeg",
+                img: "https://i.pinimg.com/736x/c2/72/83/c27283ad80e43383df081fc579cc8914.jpg",
                 desc: "Lightweight hydrating Korean essence formulated with 96.3% snail mucin to calm redness and restore luminous bounce."
             },
             {
