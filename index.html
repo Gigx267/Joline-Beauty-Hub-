@@ -566,107 +566,80 @@
         </div>
     </header>
 
-    <!-- 2. HERO -->
-    <section id="hero" class="hero-video-wrap relative flex min-h-[520px] items-center overflow-hidden sm:min-h-[620px]">
-        <video autoplay muted loop playsinline poster="v.mp4">
-            <source src="v.mp4 " type="video/mp4">
+     <!-- 2. EDITORIAL HERO SECTION WITH VIDEO BACKGROUND — SUPER COOL ENTRANCE -->
+    <section class="hero-video-wrap pt-10 pb-16 sm:pt-14 sm:pb-24 px-4 sm:px-6">
+        <!-- Background Video -->
+        <video autoplay muted loop playsinline preload="metadata" poster="">
+            <source src="https://www.pexels.com/download/video/8955782/" type="video/mp4">
+            <source src="https://www.pexels.com/download/video/8955782/" type="video/mp4">
         </video>
         <div class="hero-video-overlay"></div>
 
-        <div class="hero-video-content mx-auto w-full max-w-7xl px-5 py-16 sm:px-8 lg:px-12">
-            <div class="hero-badge-animate mb-6 inline-flex items-center gap-2 rounded-full border border-roseLine/70 bg-white/75 px-4 py-2 shadow-sm backdrop-blur-md">
-                <span class="h-2 w-2 animate-pulse rounded-full bg-rosePrimary"></span>
-                <span class="text-[10px] font-condensed font-medium uppercase tracking-[0.22em] text-inkMuted">The Beauty Vault · UK Edition</span>
+        <div class="hero-video-content max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+            <!-- Left Copy -->
+            <div class="lg:col-span-6 space-y-6">
+                <div class="hero-badge-animate inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-sm border border-roseLine shadow-sm hero-glow-pulse">
+                    <span class="w-2 h-2 rounded-full bg-rosePrimary animate-pulse"></span>
+                    <span class="font-condensed uppercase text-[11px] tracking-[0.2em] text-ink">UK's Premier Beauty Vault</span>
+                </div>
+
+                <h1 class="hero-title-animate text-4xl sm:text-6xl xl:text-[64px] font-extrabold tracking-tight text-ink leading-[1.03]">
+                    Bright skin,<br>
+                    <span class="hero-title-accent font-serif-quote italic font-semibold text-rosePrimary hero-shimmer-text">curated</span> for You
+                </h1>
+
+                <p class="hero-desc-animate text-sm sm:text-base text-inkMuted max-w-lg leading-relaxed">
+                    Authentic <strong class="text-ink">US, UK &amp; Korean</strong> Curated authentic skincare, haircare, makeup, and beauty tools at retail &amp; wholesale prices
+                </p>
+
+                <div class="hero-buttons-animate flex flex-wrap items-center gap-3 pt-1">
+                    <a href="shop.html" class="px-7 py-3.5 rounded-full bg-ink text-white text-xs font-semibold uppercase tracking-widest hover:bg-rosePrimary transition-all duration-300 shadow-lg shadow-ink/10 flex items-center gap-2 hover:scale-105 hover:shadow-xl hover:shadow-rosePrimary/20">
+                        Shop Catalog <i class="fa-solid fa-arrow-right text-[11px] transition-transform duration-300 group-hover:translate-x-1"></i>
+                    </a>
+                    <button onclick="switchToModeAndScroll('wholesale')" class="px-7 py-3.5 rounded-full bg-white/90 backdrop-blur-sm border border-roseLine text-ink text-xs font-semibold uppercase tracking-widest hover:border-rosePrimary hover:text-rosePrimary transition-all duration-300 hover:scale-105">
+                        Unlock Wholesale
+                    </button>
+                </div>
+
+                <!-- Trust micro-stats -->
+                <div class="hero-stagger-1 flex items-center gap-5 pt-2 text-[11px] text-inkMuted font-condensed uppercase tracking-widest">
+                    <span><i class="fa-solid fa-shield-halved text-rosePrimary mr-1.5"></i>100% Authentic</span>
+                    <span><i class="fa-solid fa-truck-fast text-rosePrimary mr-1.5"></i>UK Dispatch</span>
+                    <span><i class="fa-solid fa-crown text-rosePrimary mr-1.5"></i>MOQ Tiers</span>
+                </div>
             </div>
 
-            <h1 class="hero-title-animate uppercase leading-[0.95] tracking-[-0.02em] sm:text-7xl lg:text-8xl">
-  <span class="puffy-text">Authentic<br>beauty.</span><br>
-  <span class="hero-title-accent font-serif-quote normal-case tracking-[-0.01em]">
-    Curated for you.
-  </span>
-</h1>
-<style>
-/* Light pink glass-effect hero text */
-.puffy-text {
-  font-family: 'Fredoka', sans-serif;
-  font-weight: 700;
-  display: inline-block;
+            <!-- Right Editorial Visual Collage -->
+            <div class="lg:col-span-6 relative hero-mobile-visual">
+                <div class="grid grid-cols-12 gap-3 sm:gap-4 items-end">
+                    <div class="hero-visual-left col-span-7 relative rounded-[2rem] overflow-hidden border border-roseLine shadow-xl bg-blushCard aspect-[4/5]">
+                        <img src="https://i.pinimg.com/736x/84/3a/ca/843aca7e5dd5df32cbd69715a8e6d402.jpg"
+                             alt="Editorial Korean glass skin beauty ritual"
+                             class="w-full h-full object-cover" loading="lazy">
+                        <div class="absolute inset-0 bg-gradient-to-t from-ink/50 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4 text-white">
+                            <span class="px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md text-[10px] font-condensed uppercase tracking-widest">Shop Joline</span>
+                            <p class="font-serif-quote italic text-2xl leading-tight mt-1">True luxury isn’t a shelf full of hype—it’s authentic formulas that make your skin whisper back</p>
+                        </div>
+                    </div>
 
-  background: linear-gradient(180deg, #fff 0%, #ffd9ea 42%, #f8a8ca 78%, #ef7bb0 100%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-
-  /* Cool glassy shadow with a crisp pink depth */
-  filter: drop-shadow(0 10px 14px rgba(116, 150, 203, 0.38))
-          drop-shadow(0 4px 0 rgba(201, 126, 166, 0.55))
-          drop-shadow(0 0 18px rgba(255, 235, 246, 0.8));
-  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.72);
-  animation: glassTitleEntrance 1.1s cubic-bezier(.2,.75,.25,1) both;
-}
-
-.hero-title-accent {
-  font-family: 'Playfair Display', serif;
-  font-style: italic;
-  font-weight: 600;
-  font-size: 0.62em;
-  display: inline-block;
-  margin-top: 0.12em;
-
-  background: linear-gradient(180deg, #fff6fb 0%, #ffc0da 48%, #f18ab5 82%, #dd6c9e 100%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-
-  filter: drop-shadow(0 7px 10px rgba(125, 158, 205, 0.32))
-          drop-shadow(0 2px 0 rgba(211, 139, 178, 0.48));
-  -webkit-text-stroke: 0.5px rgba(255, 255, 255, 0.58);
-  animation: glassTitleEntrance 1.1s .16s cubic-bezier(.2,.75,.25,1) both;
-}
-
-@keyframes glassTitleEntrance {
-  0% {
-    opacity: 0;
-    transform: translateY(28px) scale(.96);
-    filter: blur(10px) drop-shadow(0 0 0 transparent);
-  }
-  55% {
-    opacity: 1;
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .puffy-text,
-  .hero-title-accent {
-    animation: none;
-  }
-}
- </style> 
-
-            <p class="hero-desc-animate mt-7 max-w-xl text-base leading-relaxed text-inkMuted sm:text-lg">
-                Discover authentic US, UK and Korean skincare, haircare and makeup—softly curated for every kind of glow.
-            </p>
-
-            <div class="hero-buttons-animate mt-8 flex flex-wrap items-center gap-4">
-                <a href="shop.html" class="inline-flex items-center gap-3 rounded-full bg-rosePrimary px-7 py-4 text-xs font-bold uppercase tracking-[0.16em] text-white shadow-[0_14px_30px_rgba(214,51,108,.22)] transition hover:-translate-y-1 hover:bg-roseHover">
-                    Explore the vault <i class="fa-solid fa-arrow-right"></i>
-                </a>
-                <button onclick="switchToModeAndScroll('wholesale')" class="inline-flex h-14 w-14 items-center justify-center rounded-full border border-white/90 bg-white/80 text-rosePrimary shadow-lg backdrop-blur-md transition hover:scale-105" aria-label="View wholesale pricing">
-                    <i class="fa-solid fa-play ml-0.5 text-sm"></i>
-                </button>
-            </div>
-
-            <div class="mt-10 flex flex-wrap items-center gap-5 text-[10px] font-bold uppercase tracking-[0.16em] text-inkMuted">
-                <span class="flex items-center gap-2"><i class="fa-solid fa-crown text-rosePrimary"></i> 100% authentic</span>
-                <span class="flex items-center gap-2"><i class="fa-solid fa-truck-fast text-rosePrimary"></i> UK dispatch</span>
-                <span class="flex items-center gap-2"><i class="fa-solid fa-heart text-rosePrimary"></i> Loved by 2k+ glow girls</span>
+                    <div class="col-span-5 space-y-3 sm:space-y-4">
+                        <div class="hero-visual-right rounded-[1.75rem] overflow-hidden border border-roseLine shadow-lg bg-white aspect-square hero-float-card">
+                            <img src="https://i.pinimg.com/736x/fa/3e/aa/fa3eaa85fb7c05cd36977cd5157586b1.jpg"
+                                 alt="COSRX Snail Mucin Essence"
+                                 class="w-full h-full object-cover" loading="lazy">
+                        </div>
+                        <div class="hero-float-card-delay p-4 sm:p-5 rounded-[1.75rem] bg-white/90 backdrop-blur-sm border border-roseLine shadow-lg">
+                            <p class="font-condensed uppercase text-[10px] tracking-widest text-rosePrimary font-semibold">Live Mode</p>
+                            <p class="text-sm font-bold text-ink mt-0.5">Instant MOQ Tiers</p>
+                            <p class="text-[11px] text-inkMuted mt-1 leading-snug">Resellers, spas &amp; salons save automatically inside the bag.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
+
 
     <!-- 5. PRODUCT CATALOG SECTION — CLOUD-LIKE DESIGN ELEVATED -->
     <section id="catalog" class="catalog-cloud-section px-4 sm:px-8 py-14 sm:py-20 relative overflow-hidden my-8">
