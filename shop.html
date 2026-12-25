@@ -1,56 +1,19 @@
+
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
-    <title>Shop — Joline Beauty HUB | Curated US, UK & Korean Beauty</title>
+    <title>Shop Catalog — Joline Beauty HUB (Retail & Wholesale)</title>
 
-    <meta name="description" content="Shop authentic US, UK & Korean skincare, haircare, makeup and beauty tools. Retail & wholesale pricing with instant MOQ tiers. UK delivery from Joline Beauty HUB.">
-    <meta name="keywords" content="shop Korean beauty, K-Beauty, US skincare, UK skincare, wholesale beauty, London beauty store, authentic skincare, glass skin, COSRX, Paula's Choice, Medik8, Olaplex, Charlotte Tilbury">
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Shop 100% authentic US, UK & Korean skincare, haircare, makeup, and beauty tools. Switch effortlessly between Retail and Wholesale MOQ pricing.">
     <meta name="author" content="Joline Beauty HUB">
-    <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://jolinebeautyhub.co.uk/shop.html">
 
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Shop — Joline Beauty HUB | Curated US, UK & Korean Beauty">
-    <meta property="og:description" content="Authentic US, UK & Korean beauty at retail & wholesale prices. Shop single units or unlock MOQ tiers.">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1200&q=80">
-    <meta property="og:url" content="https://jolinebeautyhub.co.uk/shop.html">
-    <meta property="og:site_name" content="Joline Beauty HUB">
-
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Shop — Joline Beauty HUB">
-    <meta name="twitter:description" content="Authentic US, UK & Korean beauty at retail & wholesale prices.">
-    <meta name="twitter:image" content="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1200&q=80">
-
+    <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23D6336C'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui, sans-serif' font-weight='800' font-size='38' fill='%23FFFFFF'%3Ej%3C/text%3E%3Ccircle cx='48' cy='48' r='5' fill='%23FFFFFF'/%3E%3C/svg%3E">
-    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23D6336C'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui, sans-serif' font-weight='800' font-size='38' fill='%23FFFFFF'%3Ej%3C/text%3E%3Ccircle cx='48' cy='48' r='5' fill='%23FFFFFF'/%3E%3C/svg%3E">
     <meta name="theme-color" content="#D6336C">
-
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        "name": "Shop — Joline Beauty HUB",
-        "description": "Curated authentic US, UK & Korean skincare, haircare, makeup, and beauty tools at retail & wholesale prices.",
-        "url": "https://jolinebeautyhub.co.uk/shop.html",
-        "mainEntity": {
-            "@type": "Store",
-            "name": "Joline Beauty HUB",
-            "url": "https://jolinebeautyhub.co.uk",
-            "telephone": "+44 20 0000 0000",
-            "email": "hello@jolinebeautyhub.co.uk",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "Central London",
-                "addressLocality": "London",
-                "addressCountry": "GB"
-            },
-            "openingHours": "Mo-Sa 09:00-18:30",
-            "priceRange": "££"
-        }
-    }
-    </script>
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -72,6 +35,7 @@
                         roseLine: '#F1D1DC',
                         ink: '#1C1417',
                         inkMuted: '#7A606A',
+                        midnight: '#24163d',
                     },
                     fontFamily: {
                         sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
@@ -93,1340 +57,613 @@
         .font-condensed { font-family: 'Oswald', sans-serif; }
         .font-serif-quote { font-family: 'Cormorant Garamond', Georgia, serif; }
 
-        /* ========== SOPHISTICATED NAVBAR ========== */
-        .nav-sophisticated {
-            background: rgba(255, 255, 255, 0.92);
-            backdrop-filter: blur(24px) saturate(180%);
-            -webkit-backdrop-filter: blur(24px) saturate(180%);
-            border: 1px solid rgba(214, 51, 108, 0.12);
-            box-shadow:
-                0 1px 2px rgba(214, 51, 108, 0.04),
-                0 8px 32px -8px rgba(214, 51, 108, 0.10),
-                inset 0 1px 0 rgba(255,255,255,0.9);
-            transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+        /* Floating Navigation */
+        .floating-nav {
+            background: rgba(255, 255, 255, .82);
+            border: 1px solid rgba(255, 255, 255, .92);
+            box-shadow: 0 16px 38px rgba(84, 71, 150, .12), inset 0 1px 0 white;
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
         }
-        .nav-sophisticated:hover {
-            box-shadow:
-                0 2px 4px rgba(214, 51, 108, 0.06),
-                0 16px 48px -12px rgba(214, 51, 108, 0.16),
-                inset 0 1px 0 rgba(255,255,255,0.95);
-            border-color: rgba(214, 51, 108, 0.22);
+        .left-orbit-nav {
+            box-shadow: 0 18px 38px rgba(79, 66, 145, .14), inset 0 1px 0 white;
         }
-        .nav-link-sophisticated {
+
+        /* Cloud Catalog Section */
+        .catalog-cloud-section {
             position: relative;
-            padding: 0.35rem 0;
-            transition: color 0.3s ease;
-        }
-        .nav-link-sophisticated::after {
-            content: '';
-            position: absolute;
-            bottom: -2px;
-            left: 50%;
-            width: 0;
-            height: 1.5px;
-            background: linear-gradient(90deg, transparent, #D6336C, transparent);
-            transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1), left 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-            border-radius: 99px;
-        }
-        .nav-link-sophisticated:hover::after {
-            width: 100%;
-            left: 0;
-        }
-        .nav-link-sophisticated:hover {
-            color: #D6336C;
-        }
-
-        /* ========== SHOP PAGE SPECIFIC ========== */
-        .shop-hero-cloud {
             background:
-                radial-gradient(ellipse 80% 60% at 10% 20%, rgba(249, 220, 230, 0.6) 0%, transparent 55%),
-                radial-gradient(ellipse 70% 50% at 90% 80%, rgba(253, 238, 243, 0.7) 0%, transparent 55%),
-                linear-gradient(180deg, #FFF7F9 0%, #FFFFFF 100%);
+                radial-gradient(ellipse 90% 70% at 15% 10%, rgba(249, 220, 230, 0.55) 0%, transparent 55%),
+                radial-gradient(ellipse 80% 60% at 85% 90%, rgba(253, 238, 243, 0.65) 0%, transparent 55%),
+                linear-gradient(180deg, #FFFFFF 0%, #FFF7F9 20%, #FFF7F9 80%, #FFFFFF 100%);
+            border-radius: 3rem;
+            box-shadow:
+                0 30px 90px -40px rgba(214, 51, 108, 0.16),
+                inset 0 1px 0 rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(241, 209, 220, 0.55);
         }
 
-        /* Filter sidebar */
-        .filter-panel {
-            background: rgba(255, 255, 255, 0.85);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border: 1px solid rgba(241, 209, 220, 0.7);
-            box-shadow: 0 8px 32px -12px rgba(214, 51, 108, 0.12);
-            border-radius: 2rem;
-            transition: all 0.3s ease;
-        }
-
-        /* Product card — cloud-like */
-        .product-card-shop {
+        /* Product Cloud Card */
+        .cloud-card-elevated {
             background: linear-gradient(145deg, #FFFFFF 0%, #FFFBFD 100%);
             border-radius: 2.2rem;
             box-shadow:
-                0 8px 28px -8px rgba(214, 51, 108, 0.10),
-                0 3px 10px -3px rgba(214, 51, 108, 0.05),
-                inset 0 1px 0 rgba(255,255,255,0.9);
+                0 10px 36px -10px rgba(214, 51, 108, 0.10),
+                0 4px 12px -4px rgba(214, 51, 108, 0.05),
+                inset 0 1px 0 rgba(255, 255, 255, 0.9);
             border: 1px solid rgba(241, 209, 220, 0.55);
-            transition:
-                box-shadow 0.5s cubic-bezier(0.34, 1.56, 0.64, 1),
-                transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1),
-                border-color 0.35s ease;
-            position: relative;
+            transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
+                        box-shadow 0.45s ease,
+                        border-color 0.35s ease;
             overflow: hidden;
         }
-        .product-card-shop:hover {
-            transform: translateY(-8px) scale(1.015);
-            box-shadow:
-                0 24px 60px -14px rgba(214, 51, 108, 0.24),
-                0 8px 20px -6px rgba(214, 51, 108, 0.10);
+        .cloud-card-elevated:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 26px 60px -16px rgba(214, 51, 108, 0.24);
             border-color: rgba(214, 51, 108, 0.35);
         }
-        .product-card-shop .product-img-shop {
+        .cloud-card-elevated:hover .product-img {
+            transform: scale(1.08);
+        }
+        .product-img {
             transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
         }
-        .product-card-shop:hover .product-img-shop {
-            transform: scale(1.08) rotate(-0.5deg);
+
+        /* Filter Pill */
+        .filter-pill.active {
+            background-color: #24163d;
+            color: #FFFFFF;
+            border-color: #24163d;
+            box-shadow: 0 6px 16px -4px rgba(36, 22, 61, 0.3);
         }
 
-        /* Filter pill */
-        .filter-pill-shop {
-            transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
-            cursor: pointer;
-            user-select: none;
-        }
-        .filter-pill-shop:hover {
-            transform: translateY(-1px);
-        }
-
-        /* Custom checkbox */
-        .custom-check {
-            appearance: none;
-            -webkit-appearance: none;
-            width: 18px;
-            height: 18px;
-            border: 1.5px solid #F1D1DC;
-            border-radius: 6px;
-            background: #fff;
-            cursor: pointer;
-            transition: all 0.2s ease;
-            position: relative;
-            flex-shrink: 0;
-        }
-        .custom-check:checked {
-            background: #D6336C;
-            border-color: #D6336C;
-        }
-        .custom-check:checked::after {
-            content: '';
-            position: absolute;
-            left: 5px;
-            top: 1px;
-            width: 5px;
-            height: 10px;
-            border: solid white;
-            border-width: 0 2px 2px 0;
-            transform: rotate(45deg);
-        }
-        .custom-check:hover {
-            border-color: #D6336C;
+        /* Mobile Menu */
+        .mobile-menu-sophisticated {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(24px);
+            border-radius: 2rem;
+            box-shadow: 0 20px 60px -16px rgba(214, 51, 108, 0.22);
+            border: 1px solid rgba(241, 209, 220, 0.6);
         }
 
-        /* Range slider */
-        input[type="range"].price-slider {
-            -webkit-appearance: none;
-            width: 100%;
-            height: 4px;
-            border-radius: 99px;
-            background: #F1D1DC;
-            outline: none;
-        }
-        input[type="range"].price-slider::-webkit-slider-thumb {
-            -webkit-appearance: none;
-            appearance: none;
-            width: 18px;
-            height: 18px;
-            border-radius: 50%;
-            background: #D6336C;
-            cursor: pointer;
-            box-shadow: 0 2px 8px rgba(214, 51, 108, 0.35);
-            transition: transform 0.2s ease;
-        }
-        input[type="range"].price-slider::-webkit-slider-thumb:hover {
-            transform: scale(1.15);
-        }
-        input[type="range"].price-slider::-moz-range-thumb {
-            width: 18px;
-            height: 18px;
-            border-radius: 50%;
-            background: #D6336C;
-            cursor: pointer;
-            border: none;
-            box-shadow: 0 2px 8px rgba(214, 51, 108, 0.35);
-        }
-
-        /* Sort dropdown */
-        .sort-select {
-            appearance: none;
-            -webkit-appearance: none;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%237A606A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
-            background-repeat: no-repeat;
-            background-position: right 14px center;
-            padding-right: 36px;
-        }
-
-        /* Reveal on scroll */
-        .shop-reveal {
-            opacity: 0;
-            transform: translateY(28px) scale(0.97);
-            transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
-                        transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .shop-reveal.visible {
-            opacity: 1;
-            transform: translateY(0) scale(1);
-        }
-
-        /* Badge pulse */
-        @keyframes badgePulse {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(214, 51, 108, 0.25); }
-            50% { box-shadow: 0 0 0 6px rgba(214, 51, 108, 0.08); }
-        }
-        .badge-pulse {
-            animation: badgePulse 2.8s ease-in-out infinite;
-        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
         /* Toast */
         @keyframes toastIn {
-            from { opacity: 0; transform: translate(-50%, 18px); }
+            from { opacity: 0; transform: translate(-50%, 16px); }
             to { opacity: 1; transform: translate(-50%, 0); }
         }
-        .toast-animate {
-            animation: toastIn 0.28s ease forwards;
-        }
+        .toast-animate { animation: toastIn 0.28s ease forwards; }
 
-        /* Scrollbar */
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: #FFF7F9; }
         ::-webkit-scrollbar-thumb { background: #F1D1DC; border-radius: 99px; }
         ::-webkit-scrollbar-thumb:hover { background: #D6336C; }
-
-        /* Mobile filter drawer */
-        .mobile-filter-overlay {
-            position: fixed;
-            inset: 0;
-            background: rgba(28, 20, 23, 0.45);
-            backdrop-filter: blur(4px);
-            z-index: 60;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.35s ease;
-        }
-        .mobile-filter-overlay.active {
-            opacity: 1;
-            visibility: visible;
-        }
-        .mobile-filter-drawer {
-            position: fixed;
-            top: 0;
-            left: 0;
-            height: 100%;
-            width: 88%;
-            max-width: 380px;
-            background: #fff;
-            z-index: 61;
-            transform: translateX(-100%);
-            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-            overflow-y: auto;
-            border-radius: 0 2rem 2rem 0;
-            box-shadow: 20px 0 60px -20px rgba(214, 51, 108, 0.25);
-        }
-        .mobile-filter-drawer.active {
-            transform: translateX(0);
-        }
-
-        /* Mobile menu */
-        @media (max-width: 640px) {
-            .mobile-menu-sophisticated {
-                background: rgba(255, 255, 255, 0.98);
-                backdrop-filter: blur(24px) saturate(180%);
-                -webkit-backdrop-filter: blur(24px) saturate(180%);
-                border-radius: 2rem;
-                box-shadow: 0 20px 60px -16px rgba(214, 51, 108, 0.22);
-                border: 1px solid rgba(241, 209, 220, 0.6);
-                overflow: hidden;
-            }
-            .mobile-menu-sophisticated a {
-                transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-                border-radius: 1.2rem;
-            }
-            .mobile-menu-sophisticated a:active {
-                transform: scale(0.97);
-                background: rgba(253, 238, 243, 0.8);
-            }
-        }
-
-        /* Sticky filter bar on desktop */
-        @media (min-width: 1024px) {
-            .filter-sticky {
-                position: sticky;
-                top: 100px;
-            }
-        }
-
-        /* Empty state */
-        .empty-shop {
-            background: rgba(255, 255, 255, 0.7);
-            backdrop-filter: blur(10px);
-            border: 1px dashed #F1D1DC;
-            border-radius: 2.5rem;
-        }
-
-        /* Quick view modal */
-        .quick-modal {
-            background: #fff;
-            border-radius: 2rem;
-            overflow: hidden;
-            box-shadow: 0 40px 100px -30px rgba(28, 20, 23, 0.4);
-            border: 1px solid rgba(241, 209, 220, 0.6);
-        }
-
-        /* Rating stars */
-        .star-filled { color: #D6336C; }
-        .star-empty { color: #F1D1DC; }
-
-        /* Loading skeleton */
-        @keyframes shimmer {
-            0% { background-position: -200% 0; }
-            100% { background-position: 200% 0; }
-        }
-        .skeleton {
-            background: linear-gradient(90deg, #FDEEF3 25%, #FFF7F9 50%, #FDEEF3 75%);
-            background-size: 200% 100%;
-            animation: shimmer 1.5s infinite;
-        }
     </style>
 </head>
 <body class="antialiased selection:bg-blushDeep selection:text-ink">
 
-    <!-- TOP BAR -->
+    <!-- Top Announcement Bar -->
     <div class="bg-ink text-white text-[10px] sm:text-[11px] font-condensed uppercase tracking-[0.22em] py-2 text-center px-4">
-        100% Authentic US • UK • Korean Beauty &nbsp;|&nbsp; UK Delivery &nbsp;|&nbsp; Nationwide Dispatch
+        100% Authentic US • UK • Korean Beauty &nbsp;|&nbsp; UK Delivery &nbsp;|&nbsp; Instant Wholesale MOQ Tiers
     </div>
 
-    <!-- HEADER -->
-    <header class="sticky top-0 z-40 px-3 sm:px-6 pt-3">
-        <nav class="nav-sophisticated max-w-7xl mx-auto rounded-full px-4 sm:px-7 py-3 flex items-center justify-between">
-            <a href="index.html" class="flex items-center gap-2.5 shrink-0 group" aria-label="Joline Beauty HUB Home">
-                <span class="text-2xl sm:text-3xl font-extrabold tracking-tighter text-rosePrimary leading-none transition-transform duration-300 group-hover:scale-105">joline<span class="text-ink">.</span></span>
-                <span class="hidden lg:inline-block text-[10px] font-condensed uppercase tracking-widest text-inkMuted border-l border-roseLine pl-3">Wholesale Beauty Hub</span>
+    <!-- Vertical Floating Icon Rail -->
+    <aside class="left-orbit-nav fixed left-4 top-1/2 z-30 hidden -translate-y-1/2 flex-col gap-2 rounded-full border border-white/80 bg-white/75 p-2 backdrop-blur-xl lg:flex" aria-label="Quick navigation">
+        <a href="index.html" class="flex h-10 w-10 items-center justify-center rounded-full text-[#71658e] transition hover:bg-[#ef6d9f] hover:text-white" title="Home"><i class="fa-solid fa-house text-xs"></i></a>
+        <a href="about.html" class="flex h-10 w-10 items-center justify-center rounded-full text-[#71658e] transition hover:bg-[#ef6d9f] hover:text-white" title="About Us"><i class="fa-solid fa-heart text-xs"></i></a>
+        <a href="shop.html" class="flex h-10 w-10 items-center justify-center rounded-full bg-[#24163d] text-white shadow-lg" title="Shop"><i class="fa-solid fa-bag-shopping text-xs"></i></a>
+        <a href="Blog.html" class="flex h-10 w-10 items-center justify-center rounded-full text-[#71658e] transition hover:bg-[#ef6d9f] hover:text-white" title="Routines"><i class="fa-solid fa-wand-magic-sparkles text-xs"></i></a>
+        <button onclick="openInquiryModal()" class="flex h-10 w-10 items-center justify-center rounded-full text-[#71658e] transition hover:bg-[#f5a45d] hover:text-white" title="Wholesale Inquiry"><i class="fa-solid fa-envelope text-xs"></i></button>
+    </aside>
+
+    <!-- Floating Header -->
+    <header class="sticky top-0 z-40 px-3 pt-3 sm:px-6 lg:pl-20">
+        <nav class="floating-nav mx-auto flex max-w-7xl items-center justify-between rounded-full px-4 py-3 sm:px-6">
+            <a href="index.html" class="flex shrink-0 items-center gap-2" aria-label="Joline Beauty HUB Home">
+                <span class="text-2xl font-extrabold tracking-tighter text-[#ef6d9f] sm:text-3xl">joline<span class="text-[#24163d]">.</span></span>
             </a>
 
-            <div class="hidden md:flex items-center gap-8 text-xs font-medium text-inkMuted">
-                <a href="about.html" class="nav-link-sophisticated">About</a>
-                <a href="shop.html" class="nav-link-sophisticated text-rosePrimary font-semibold">Shop</a>
-                <a href="Blog.html" class="nav-link-sophisticated">Routine</a>
-                <a href="shop.html" class="nav-link-sophisticated">Skin Care</a>
-                <a href="Blog.html" class="nav-link-sophisticated">Make Up</a>
+            <div class="hidden items-center gap-7 text-xs font-semibold text-[#71658e] md:flex">
+                <a href="about.html" class="transition hover:text-[#ef6d9f]">About</a>
+                <a href="shop.html" class="text-[#ef6d9f]">Shop</a>
+                <a href="Blog.html" class="transition hover:text-[#ef6d9f]">Routines</a>
+                <button onclick="setCategory('Makeup')" class="transition hover:text-[#ef6d9f]">Make up</button>
             </div>
 
-            <div class="flex items-center gap-2 sm:gap-3">
-                <!-- Retail / Wholesale Switch -->
-                <button onclick="togglePricingMode()" aria-label="Toggle Retail or Wholesale pricing"
-                        class="relative flex items-center bg-blushCard border border-roseLine rounded-full p-0.5 w-[142px] sm:w-[164px] h-8 cursor-pointer select-none shadow-inner">
-                    <span id="toggleThumb" class="toggle-thumb absolute top-0.5 left-0.5 w-[calc(50%-2px)] h-[calc(100%-4px)] bg-rosePrimary rounded-full shadow-sm transition-transform duration-300"></span>
-                    <span id="labelRetail" class="relative z-10 w-1/2 text-center text-[10px] font-condensed uppercase tracking-wider font-semibold text-white transition-colors duration-300">Retail</span>
-                    <span id="labelWholesale" class="relative z-10 w-1/2 text-center text-[10px] font-condensed uppercase tracking-wider font-semibold text-ink transition-colors duration-300">Wholesale</span>
+            <div class="flex items-center gap-2">
+                <!-- Retail / Wholesale Toggle -->
+                <button onclick="togglePricingMode()" aria-label="Toggle Retail or Wholesale pricing" class="relative flex h-9 w-[134px] items-center rounded-full border border-white bg-[#f1efff] p-0.5 shadow-inner sm:w-[154px]">
+                    <span id="toggleThumb" class="absolute left-0.5 top-0.5 h-[calc(100%-4px)] w-[calc(50%-2px)] rounded-full bg-[#ef6d9f] shadow-md transition-transform duration-300"></span>
+                    <span id="labelRetail" class="relative z-10 w-1/2 text-center text-[9px] font-bold uppercase tracking-wider text-white transition-colors">Retail</span>
+                    <span id="labelWholesale" class="relative z-10 w-1/2 text-center text-[9px] font-bold uppercase tracking-wider text-[#71658e] transition-colors">Wholesale</span>
                 </button>
 
-                <!-- Search trigger -->
-                <button onclick="focusSearch()" title="Search Catalog" aria-label="Search Catalog" class="hidden sm:flex w-9 h-9 rounded-full bg-blushCanvas border border-roseLine items-center justify-center text-ink hover:border-rosePrimary hover:text-rosePrimary transition-all duration-300 hover:scale-105">
-                    <i class="fa-solid fa-magnifying-glass text-xs"></i>
-                </button>
-
-                <!-- Bag Button -->
-                <button onclick="openCart()" aria-label="Open Shopping Bag" class="relative flex items-center gap-2 px-3.5 py-2 rounded-full bg-ink text-white text-xs font-semibold hover:bg-rosePrimary transition-all duration-300 hover:scale-105 shadow-sm">
-                    <i class="fa-solid fa-bag-shopping text-xs"></i>
+                <button onclick="openCart()" aria-label="Open Shopping Bag" class="relative flex h-9 items-center gap-2 rounded-full bg-[#24163d] px-3.5 text-xs font-bold text-white shadow-lg transition hover:bg-rosePrimary">
+                    <i class="fa-solid fa-bag-shopping"></i>
                     <span class="hidden sm:inline">Bag</span>
-                    <span id="cartCount" class="min-w-[18px] h-[18px] px-1 rounded-full bg-rosePrimary text-white text-[10px] font-bold flex items-center justify-center">0</span>
+                    <span id="cartCount" class="flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-[#ef6d9f] px-1 text-[9px]">0</span>
                 </button>
 
-                <!-- Mobile menu button -->
-                <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden w-9 h-9 rounded-full bg-blushCanvas border border-roseLine flex items-center justify-center text-ink transition-all duration-300 active:scale-90">
+                <button id="mobileMenuBtn" aria-label="Toggle Menu" class="flex h-9 w-9 items-center justify-center rounded-full border border-white bg-white/80 text-[#24163d] md:hidden">
                     <i class="fa-solid fa-bars text-xs"></i>
                 </button>
             </div>
         </nav>
 
-        <!-- Mobile Dropdown -->
-        <div id="mobileMenu" class="hidden md:hidden max-w-7xl mx-auto mt-2 mobile-menu-sophisticated p-4 space-y-2 text-xs font-medium">
-            <a href="index.html" class="block px-4 py-3 rounded-2xl hover:bg-blushCanvas text-ink">Home</a>
-            <a href="shop.html" class="block px-4 py-3 rounded-2xl bg-blushCard text-rosePrimary font-semibold">Product Catalog</a>
-            <a href="about.html" class="block px-4 py-3 rounded-2xl hover:bg-blushCanvas text-ink">About Us</a>
-            <a href="Blog.html" class="block px-4 py-3 rounded-2xl hover:bg-blushCanvas text-ink">Skin Routine</a>
+        <div id="mobileMenu" class="mobile-menu-sophisticated mx-auto mt-2 hidden max-w-7xl space-y-2 p-4 text-xs font-semibold md:hidden">
+            <a href="index.html" class="block rounded-2xl px-4 py-3 text-[#24163d] hover:bg-blushCard">Home</a>
+            <a href="about.html" class="block rounded-2xl px-4 py-3 text-[#24163d] hover:bg-blushCard">About Us</a>
+            <a href="shop.html" class="block rounded-2xl bg-blushCard px-4 py-3 text-rosePrimary">Product Catalog</a>
+            <a href="Blog.html" class="block rounded-2xl px-4 py-3 text-[#24163d] hover:bg-blushCard">Skin Routine</a>
+            <button onclick="openInquiryModal()" class="w-full rounded-2xl bg-[#fde7f0] px-4 py-3 text-left text-[#ef6d9f]">Wholesale Inquiry</button>
         </div>
     </header>
 
-    <!-- ===== SHOP HERO ===== -->
-    <section class="shop-hero-cloud pt-10 pb-12 px-4 sm:px-6 relative overflow-hidden">
-        <div class="max-w-7xl mx-auto">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
-                <div class="space-y-2">
-                    <nav class="flex items-center gap-2 text-[11px] font-condensed uppercase tracking-widest text-inkMuted">
-                        <a href="index.html" class="hover:text-rosePrimary transition-colors">Home</a>
-                        <i class="fa-solid fa-chevron-right text-[8px]"></i>
-                        <span class="text-rosePrimary">Shop</span>
-                    </nav>
-                    <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-ink">
-                        The <span class="font-serif-quote italic font-semibold text-rosePrimary">Beauty</span> Catalog
-                    </h1>
-                    <p class="text-sm text-inkMuted max-w-lg">
-                        <span id="productCountHero" class="font-semibold text-ink">12</span> curated essentials from <strong class="text-ink">US, UK &amp; Korean</strong> brands. Active pricing: <strong id="modeLabelHero" class="text-rosePrimary">Retail</strong>.
-                    </p>
-                </div>
+    <!-- STORE HEADER -->
+    <section class="px-4 pt-10 pb-6 sm:px-6 sm:pt-14 lg:pl-20">
+        <div class="mx-auto max-w-7xl flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+            <div class="space-y-2">
+                <span class="inline-flex items-center gap-2 rounded-full border border-roseLine bg-blushCanvas px-3.5 py-1 text-[10px] font-condensed uppercase tracking-[0.2em] text-rosePrimary font-semibold">
+                    <span class="h-1.5 w-1.5 rounded-full bg-rosePrimary animate-pulse"></span>
+                    <span id="modeBannerText">Retail Mode — Single Units</span>
+                </span>
+                <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-midnight">
+                    The Beauty <span class="font-serif-quote italic font-semibold text-rosePrimary">Vault</span>
+                </h1>
+                <p class="text-sm text-inkMuted max-w-lg">
+                    Curated authentic US, UK & Korean skincare, haircare, makeup & tools. Switch the toggle above to unlock instant wholesale MOQ pricing.
+                </p>
+            </div>
 
-                <!-- Search bar -->
-                <div class="relative w-full md:w-96">
-                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-inkMuted text-xs"></i>
-                    <input id="shopSearch" type="text" placeholder="Search brands, products, ingredients..."
-                           class="w-full pl-10 pr-12 py-3 rounded-full bg-white/90 backdrop-blur-sm border border-roseLine text-xs focus:outline-none focus:border-rosePrimary focus:shadow-[0_0_0_4px_rgba(214,51,108,0.08)] transition-all">
-                    <button onclick="clearSearch()" id="clearSearchBtn" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-blushCard text-inkMuted hover:text-rosePrimary items-center justify-center text-[10px]">
-                        <i class="fa-solid fa-xmark"></i>
-                    </button>
-                </div>
+            <!-- Search Bar -->
+            <div class="relative w-full lg:w-80">
+                <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-xs text-inkMuted"></i>
+                <input id="searchInput" type="text" oninput="renderProducts()" placeholder="Search brands, serums, SPF..." class="w-full rounded-full border border-roseLine bg-white py-3 pl-10 pr-4 text-xs shadow-sm outline-none transition focus:border-rosePrimary focus:ring-2 focus:ring-blushDeep">
             </div>
         </div>
     </section>
 
-    <!-- ===== MAIN SHOP LAYOUT ===== -->
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 pb-16 sm:pb-24">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
-
-            <!-- ===== LEFT SIDEBAR: FILTERS (Desktop) ===== -->
-            <aside class="hidden lg:block lg:col-span-3">
-                <div class="filter-sticky filter-panel p-6 space-y-6">
-                    <!-- Header -->
-                    <div class="flex items-center justify-between">
-                        <h2 class="font-condensed uppercase text-xs tracking-[0.18em] text-ink font-semibold">Filters</h2>
-                        <button onclick="resetAllFilters()" class="text-[10px] font-condensed uppercase tracking-wider text-rosePrimary hover:text-roseHover transition-colors">
-                            Reset All
-                        </button>
-                    </div>
-
-                    <!-- Active filters chips -->
-                    <div id="activeFiltersDesktop" class="flex flex-wrap gap-1.5"></div>
-
-                    <!-- Origin filter -->
-                    <div>
-                        <h3 class="font-condensed uppercase text-[10px] tracking-widest text-inkMuted mb-2.5 flex items-center gap-1.5">
-                            <i class="fa-solid fa-globe text-rosePrimary text-[9px]"></i> Origin
-                        </h3>
-                        <div class="space-y-2">
-                            <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer hover:text-rosePrimary transition-colors">
-                                <input type="checkbox" class="custom-check origin-filter" value="US" onchange="applyFilters()">
-                                <span>United States (US)</span>
-                                <span class="ml-auto text-[10px] text-inkMuted" data-origin-count="US"></span>
-                            </label>
-                            <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer hover:text-rosePrimary transition-colors">
-                                <input type="checkbox" class="custom-check origin-filter" value="UK" onchange="applyFilters()">
-                                <span>United Kingdom (UK)</span>
-                                <span class="ml-auto text-[10px] text-inkMuted" data-origin-count="UK"></span>
-                            </label>
-                            <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer hover:text-rosePrimary transition-colors">
-                                <input type="checkbox" class="custom-check origin-filter" value="KR" onchange="applyFilters()">
-                                <span>Korean K-Beauty (KR)</span>
-                                <span class="ml-auto text-[10px] text-inkMuted" data-origin-count="KR"></span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <!-- Category filter -->
-                    <div class="border-t border-roseLine/70 pt-5">
-                        <h3 class="font-condensed uppercase text-[10px] tracking-widest text-inkMuted mb-2.5 flex items-center gap-1.5">
-                            <i class="fa-solid fa-layer-group text-rosePrimary text-[9px]"></i> Category
-                        </h3>
-                        <div class="space-y-2">
-                            <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer hover:text-rosePrimary transition-colors">
-                                <input type="checkbox" class="custom-check category-filter" value="Skincare" onchange="applyFilters()">
-                                <span>Skincare</span>
-                                <span class="ml-auto text-[10px] text-inkMuted" data-category-count="Skincare"></span>
-                            </label>
-                            <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer hover:text-rosePrimary transition-colors">
-                                <input type="checkbox" class="custom-check category-filter" value="Haircare" onchange="applyFilters()">
-                                <span>Haircare</span>
-                                <span class="ml-auto text-[10px] text-inkMuted" data-category-count="Haircare"></span>
-                            </label>
-                            <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer hover:text-rosePrimary transition-colors">
-                                <input type="checkbox" class="custom-check category-filter" value="Makeup" onchange="applyFilters()">
-                                <span>Makeup</span>
-                                <span class="ml-auto text-[10px] text-inkMuted" data-category-count="Makeup"></span>
-                            </label>
-                            <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer hover:text-rosePrimary transition-colors">
-                                <input type="checkbox" class="custom-check category-filter" value="Tools" onchange="applyFilters()">
-                                <span>Beauty Tools</span>
-                                <span class="ml-auto text-[10px] text-inkMuted" data-category-count="Tools"></span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <!-- Price range -->
-                    <div class="border-t border-roseLine/70 pt-5">
-                        <h3 class="font-condensed uppercase text-[10px] tracking-widest text-inkMuted mb-2.5 flex items-center gap-1.5">
-                            <i class="fa-solid fa-sterling-sign text-rosePrimary text-[9px]"></i> Price Range
-                        </h3>
-                        <div class="space-y-3">
-                            <input id="priceMax" type="range" min="10" max="60" value="60" step="1" class="price-slider" oninput="updatePriceRange(this.value)">
-                            <div class="flex items-center justify-between text-[11px] text-inkMuted font-medium">
-                                <span id="priceMinLabel">£10</span>
-                                <span id="priceMaxLabel" class="text-rosePrimary font-bold">£60</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- In stock / MOQ toggle -->
-                    <div class="border-t border-roseLine/70 pt-5">
-                        <h3 class="font-condensed uppercase text-[10px] tracking-widest text-inkMuted mb-2.5 flex items-center gap-1.5">
-                            <i class="fa-solid fa-sparkles text-rosePrimary text-[9px]"></i> Availability
-                        </h3>
-                        <div class="space-y-2">
-                            <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer hover:text-rosePrimary transition-colors">
-                                <input type="checkbox" id="inStockToggle" class="custom-check" checked onchange="applyFilters()">
-                                <span>In Stock Only</span>
-                            </label>
-                            <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer hover:text-rosePrimary transition-colors">
-                                <input type="checkbox" id="moqOnlyToggle" class="custom-check" onchange="applyFilters()">
-                                <span>Wholesale MOQ Available</span>
-                            </label>
-                        </div>
-                    </div>
-                </div>
-            </aside>
-
-            <!-- ===== RIGHT: TOOLBAR + PRODUCT GRID ===== -->
-            <div class="lg:col-span-9">
-
-                <!-- Mobile filter bar (visible on small screens) -->
-                <div class="lg:hidden flex items-center gap-2 mb-5">
-                    <button onclick="openMobileFilters()" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-white border border-roseLine text-xs font-semibold text-ink hover:border-rosePrimary transition-all">
-                        <i class="fa-solid fa-sliders text-rosePrimary text-[11px]"></i>
-                        Filters
-                        <span id="mobileFilterCount" class="min-w-[18px] h-[18px] px-1 rounded-full bg-rosePrimary text-white text-[9px] font-bold flex items-center justify-center">0</span>
-                    </button>
-                    <div class="relative flex-1">
-                        <select id="sortSelectMobile" onchange="applySort(this.value)" class="sort-select w-full px-4 py-2.5 rounded-full bg-white border border-roseLine text-xs font-medium text-ink focus:outline-none focus:border-rosePrimary cursor-pointer">
-                            <option value="featured">Featured</option>
-                            <option value="price-low">Price: Low → High</option>
-                            <option value="price-high">Price: High → Low</option>
-                            <option value="name-az">Name: A → Z</option>
-                            <option value="brand-az">Brand: A → Z</option>
-                        </select>
-                    </div>
+    <!-- FILTER & CATALOG CLOUD SECTION -->
+    <section class="mx-3 sm:mx-6 lg:ml-20 mb-20 catalog-cloud-section px-4 py-8 sm:px-8 sm:py-12">
+        <div class="mx-auto max-w-7xl">
+            <!-- Filter Toolbar -->
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 border-b border-roseLine/50">
+                <!-- Category Pills -->
+                <div id="categoryFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                    <button onclick="setCategory('All')" data-cat="All" class="filter-pill active shrink-0 rounded-full border border-roseLine bg-white px-5 py-2 text-xs font-bold text-ink transition hover:border-rosePrimary">All</button>
+                    <button onclick="setCategory('Skincare')" data-cat="Skincare" class="filter-pill shrink-0 rounded-full border border-roseLine bg-white px-5 py-2 text-xs font-bold text-ink transition hover:border-rosePrimary">Skincare</button>
+                    <button onclick="setCategory('Haircare')" data-cat="Haircare" class="filter-pill shrink-0 rounded-full border border-roseLine bg-white px-5 py-2 text-xs font-bold text-ink transition hover:border-rosePrimary">Haircare</button>
+                    <button onclick="setCategory('Makeup')" data-cat="Makeup" class="filter-pill shrink-0 rounded-full border border-roseLine bg-white px-5 py-2 text-xs font-bold text-ink transition hover:border-rosePrimary">Makeup</button>
+                    <button onclick="setCategory('Tools')" data-cat="Tools" class="filter-pill shrink-0 rounded-full border border-roseLine bg-white px-5 py-2 text-xs font-bold text-ink transition hover:border-rosePrimary">Tools</button>
                 </div>
 
-                <!-- Desktop toolbar -->
-                <div class="hidden lg:flex items-center justify-between mb-6 pb-4 border-b border-roseLine/60">
-                    <div class="flex items-center gap-3">
-                        <p class="text-xs text-inkMuted">
-                            Showing <strong id="resultCountDesktop" class="text-ink">12</strong> products
-                        </p>
-                        <div id="activeFiltersDesktopBar" class="flex flex-wrap gap-1.5"></div>
-                    </div>
-
-                    <div class="flex items-center gap-3">
-                        <!-- View toggle -->
-                        <div class="flex items-center bg-blushCanvas border border-roseLine rounded-full p-0.5">
-                            <button id="gridViewBtn" onclick="setView('grid')" class="w-8 h-8 rounded-full flex items-center justify-center text-ink bg-white shadow-sm transition-all" title="Grid view">
-                                <i class="fa-solid fa-grip text-[11px]"></i>
-                            </button>
-                            <button id="listViewBtn" onclick="setView('list')" class="w-8 h-8 rounded-full flex items-center justify-center text-inkMuted hover:text-ink transition-all" title="List view">
-                                <i class="fa-solid fa-list text-[11px]"></i>
-                            </button>
-                        </div>
-
-                        <!-- Sort dropdown -->
-                        <div class="relative">
-                            <select id="sortSelect" onchange="applySort(this.value)" class="sort-select px-4 py-2 rounded-full bg-white border border-roseLine text-xs font-medium text-ink focus:outline-none focus:border-rosePrimary cursor-pointer">
-                                <option value="featured">Featured</option>
-                                <option value="price-low">Price: Low → High</option>
-                                <option value="price-high">Price: High → Low</option>
-                                <option value="name-az">Name: A → Z</option>
-                                <option value="brand-az">Brand: A → Z</option>
-                            </select>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Active filters bar (mobile) -->
-                <div id="activeFiltersMobile" class="lg:hidden flex flex-wrap gap-1.5 mb-4"></div>
-
-                <!-- Product Grid / List -->
-                <div id="productContainer" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5"></div>
-
-                <!-- Empty state -->
-                <div id="emptyState" class="hidden empty-shop p-12 text-center space-y-3">
-                    <i class="fa-solid fa-sparkles text-3xl text-rosePrimary/50"></i>
-                    <h3 class="text-lg font-bold text-ink">No products match your filters</h3>
-                    <p class="text-xs text-inkMuted max-w-sm mx-auto">Try adjusting your search, price range, or clearing some filters to see more beauty essentials.</p>
-                    <button onclick="resetAllFilters()" class="mt-2 px-6 py-2.5 rounded-full bg-ink text-white text-xs font-semibold hover:bg-rosePrimary transition-colors">
-                        Reset All Filters
-                    </button>
-                </div>
-
-                <!-- Load more -->
-                <div id="loadMoreWrap" class="hidden text-center mt-10">
-                    <button onclick="loadMore()" class="px-8 py-3 rounded-full bg-white border border-roseLine text-ink text-xs font-semibold uppercase tracking-widest hover:border-rosePrimary hover:text-rosePrimary transition-all duration-300">
-                        Load More Products
-                    </button>
+                <!-- Origin + Count -->
+                <div class="flex items-center gap-3 shrink-0">
+                    <select id="originFilter" onchange="renderProducts()" class="rounded-full border border-roseLine bg-white px-4 py-2 text-xs font-semibold text-midnight outline-none focus:border-rosePrimary cursor-pointer">
+                        <option value="All">All Origins (US/UK/KR)</option>
+                        <option value="KR">South Korea (K-Beauty)</option>
+                        <option value="US">United States</option>
+                        <option value="UK">United Kingdom</option>
+                    </select>
+                    <span id="productCount" class="text-[11px] font-condensed uppercase tracking-widest text-inkMuted font-semibold">0 Items</span>
                 </div>
             </div>
+
+            <!-- Product Grid -->
+            <div id="productGrid" class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Populated dynamically via JS -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="emptyState" class="hidden py-20 text-center">
+                <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-blushCard text-rosePrimary text-2xl mb-4">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <h3 class="text-lg font-bold text-midnight">No matching products found</h3>
+                <p class="text-xs text-inkMuted mt-1">Try clearing your search or switching category filters.</p>
+                <button onclick="resetFilters()" class="mt-4 rounded-full bg-midnight px-6 py-2.5 text-xs font-bold text-white hover:bg-rosePrimary transition">Reset Filters</button>
+            </div>
         </div>
-    </div>
+    </section>
 
-    <!-- ===== MOBILE FILTER DRAWER ===== -->
-    <div id="mobileFilterOverlay" onclick="closeMobileFilters()" class="mobile-filter-overlay"></div>
-    <aside id="mobileFilterDrawer" class="mobile-filter-drawer p-6">
-        <div class="flex items-center justify-between mb-6">
-            <h2 class="text-lg font-bold text-ink">Filters</h2>
-            <button onclick="closeMobileFilters()" class="w-9 h-9 rounded-full bg-blushCanvas border border-roseLine flex items-center justify-center text-ink hover:border-rosePrimary">
-                <i class="fa-solid fa-xmark text-xs"></i>
-            </button>
-        </div>
-
-        <div class="space-y-6">
-            <!-- Active filters -->
-            <div id="activeFiltersMobileDrawer" class="flex flex-wrap gap-1.5"></div>
-
-            <!-- Origin -->
+    <!-- FOOTER -->
+    <footer class="border-t border-roseLine/60 bg-blushCanvas px-4 py-12 sm:px-6 lg:pl-20">
+        <div class="mx-auto max-w-7xl flex flex-col sm:flex-row items-center justify-between gap-6">
             <div>
-                <h3 class="font-condensed uppercase text-[10px] tracking-widest text-inkMuted mb-2.5 flex items-center gap-1.5">
-                    <i class="fa-solid fa-globe text-rosePrimary text-[9px]"></i> Origin
-                </h3>
-                <div class="space-y-2">
-                    <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer">
-                        <input type="checkbox" class="custom-check origin-filter-mobile" value="US" onchange="applyFilters()">
-                        <span>United States (US)</span>
-                    </label>
-                    <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer">
-                        <input type="checkbox" class="custom-check origin-filter-mobile" value="UK" onchange="applyFilters()">
-                        <span>United Kingdom (UK)</span>
-                    </label>
-                    <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer">
-                        <input type="checkbox" class="custom-check origin-filter-mobile" value="KR" onchange="applyFilters()">
-                        <span>Korean K-Beauty (KR)</span>
-                    </label>
-                </div>
+                <span class="text-2xl font-extrabold tracking-tighter text-[#ef6d9f]">joline<span class="text-midnight">.</span></span>
+                <p class="text-xs text-inkMuted mt-1">Central London, UK • hello@jolinebeautyhub.co.uk</p>
             </div>
-
-            <!-- Category -->
-            <div class="border-t border-roseLine/70 pt-5">
-                <h3 class="font-condensed uppercase text-[10px] tracking-widest text-inkMuted mb-2.5 flex items-center gap-1.5">
-                    <i class="fa-solid fa-layer-group text-rosePrimary text-[9px]"></i> Category
-                </h3>
-                <div class="space-y-2">
-                    <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer">
-                        <input type="checkbox" class="custom-check category-filter-mobile" value="Skincare" onchange="applyFilters()">
-                        <span>Skincare</span>
-                    </label>
-                    <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer">
-                        <input type="checkbox" class="custom-check category-filter-mobile" value="Haircare" onchange="applyFilters()">
-                        <span>Haircare</span>
-                    </label>
-                    <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer">
-                        <input type="checkbox" class="custom-check category-filter-mobile" value="Makeup" onchange="applyFilters()">
-                        <span>Makeup</span>
-                    </label>
-                    <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer">
-                        <input type="checkbox" class="custom-check category-filter-mobile" value="Tools" onchange="applyFilters()">
-                        <span>Beauty Tools</span>
-                    </label>
-                </div>
+            <div class="flex flex-wrap items-center gap-6 text-xs font-semibold text-inkMuted">
+                <a href="index.html" class="hover:text-rosePrimary">Home</a>
+                <a href="about.html" class="hover:text-rosePrimary">About</a>
+                <a href="shop.html" class="text-rosePrimary">Shop</a>
+                <a href="Blog.html" class="hover:text-rosePrimary">Routines</a>
             </div>
-
-            <!-- Price -->
-            <div class="border-t border-roseLine/70 pt-5">
-                <h3 class="font-condensed uppercase text-[10px] tracking-widest text-inkMuted mb-2.5 flex items-center gap-1.5">
-                    <i class="fa-solid fa-sterling-sign text-rosePrimary text-[9px]"></i> Price Range
-                </h3>
-                <div class="space-y-3">
-                    <input id="priceMaxMobile" type="range" min="10" max="60" value="60" step="1" class="price-slider" oninput="updatePriceRange(this.value)">
-                    <div class="flex items-center justify-between text-[11px] text-inkMuted font-medium">
-                        <span>£10</span>
-                        <span id="priceMaxLabelMobile" class="text-rosePrimary font-bold">£60</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Availability -->
-            <div class="border-t border-roseLine/70 pt-5">
-                <h3 class="font-condensed uppercase text-[10px] tracking-widest text-inkMuted mb-2.5 flex items-center gap-1.5">
-                    <i class="fa-solid fa-sparkles text-rosePrimary text-[9px]"></i> Availability
-                </h3>
-                <div class="space-y-2">
-                    <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer">
-                        <input type="checkbox" id="inStockToggleMobile" class="custom-check" checked onchange="applyFilters()">
-                        <span>In Stock Only</span>
-                    </label>
-                    <label class="flex items-center gap-2.5 text-xs text-ink cursor-pointer">
-                        <input type="checkbox" id="moqOnlyToggleMobile" class="custom-check" onchange="applyFilters()">
-                        <span>Wholesale MOQ Available</span>
-                    </label>
-                </div>
-            </div>
-
-            <!-- Apply button -->
-            <div class="border-t border-roseLine/70 pt-5">
-                <button onclick="closeMobileFilters(); applyFilters();" class="w-full py-3 rounded-full bg-ink text-white text-xs font-semibold uppercase tracking-widest hover:bg-rosePrimary transition-colors">
-                    Apply Filters
-                </button>
-                <button onclick="resetAllFilters()" class="w-full mt-2 py-2.5 rounded-full bg-blushCanvas border border-roseLine text-ink text-xs font-semibold hover:border-rosePrimary transition-colors">
-                    Reset All
-                </button>
+            <div class="flex items-center gap-3">
+                <a href="https://www.instagram.com/jolinebeautyhub" target="_blank" rel="noopener" class="flex h-9 w-9 items-center justify-center rounded-full bg-white text-midnight shadow-sm hover:bg-rosePrimary hover:text-white transition" aria-label="Instagram"><i class="fa-brands fa-instagram text-sm"></i></a>
+                <a href="https://www.tiktok.com/@jolinebeautyhub" target="_blank" rel="noopener" class="flex h-9 w-9 items-center justify-center rounded-full bg-white text-midnight shadow-sm hover:bg-rosePrimary hover:text-white transition" aria-label="TikTok"><i class="fa-brands fa-tiktok text-sm"></i></a>
             </div>
         </div>
-    </aside>
+        <p class="text-center text-[11px] text-inkMuted mt-8">&copy; 2026 Joline Beauty HUB. All rights reserved.</p>
+    </footer>
 
-    <!-- ===== QUICK VIEW MODAL ===== -->
-    <div id="quickViewModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/50 backdrop-blur-sm">
-        <div class="quick-modal max-w-3xl w-full relative grid grid-cols-1 md:grid-cols-2 max-h-[90vh] overflow-y-auto">
-            <button onclick="closeQuickView()" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white/90 border border-roseLine flex items-center justify-center hover:border-rosePrimary text-ink">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-            <div class="bg-blushCard aspect-square md:aspect-auto">
-                <img id="qvImg" src="" alt="" class="w-full h-full object-cover">
-            </div>
-            <div class="p-6 sm:p-7 flex flex-col justify-between space-y-4">
-                <div>
-                    <div class="flex items-center gap-2 mb-2">
-                        <span id="qvOrigin" class="px-2.5 py-0.5 rounded-full bg-blushCard border border-roseLine text-[10px] font-condensed uppercase tracking-wider text-rosePrimary font-medium"></span>
-                        <span id="qvBrand" class="font-condensed uppercase text-xs tracking-wider text-inkMuted"></span>
-                    </div>
-                    <h3 id="qvName" class="text-2xl font-bold tracking-tight text-ink leading-snug"></h3>
-                    <div class="flex items-center gap-1 mt-1.5">
-                        <span class="star-filled text-xs">★★★★★</span>
-                        <span class="text-[10px] text-inkMuted ml-1">(128 reviews)</span>
-                    </div>
-                    <p id="qvDesc" class="text-xs text-inkMuted mt-2 leading-relaxed"></p>
-
-                    <div class="mt-4 p-3.5 rounded-2xl bg-blushCanvas border border-roseLine grid grid-cols-2 gap-3">
-                        <div>
-                            <p class="text-[10px] uppercase font-condensed text-inkMuted">Retail</p>
-                            <p id="qvRetail" class="text-lg font-bold text-ink"></p>
-                        </div>
-                        <div class="border-l border-roseLine pl-3">
-                            <p class="text-[10px] uppercase font-condensed text-rosePrimary font-medium">Wholesale</p>
-                            <p id="qvWholesale" class="text-lg font-bold text-rosePrimary"></p>
-                            <p id="qvMoq" class="text-[10px] text-inkMuted"></p>
-                        </div>
-                    </div>
-
-                    <div class="mt-4">
-                        <p class="font-condensed uppercase text-[10px] tracking-widest text-rosePrimary mb-2">Key Ingredient Spec</p>
-                        <div class="text-xs border-t border-roseLine pt-2 grid grid-cols-12 gap-2">
-                            <span id="qvComp" class="col-span-5 font-semibold text-ink"></span>
-                            <span id="qvCap" class="col-span-7 text-inkMuted"></span>
-                        </div>
-                    </div>
-                </div>
-                <button id="qvAddBtn" class="w-full py-3 rounded-full bg-ink text-white text-xs font-semibold uppercase tracking-wider hover:bg-rosePrimary transition-colors">
-                    Add to Bag
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===== CART DRAWER ===== -->
-    <div id="cartOverlay" onclick="closeCart()" class="fixed inset-0 bg-ink/40 backdrop-blur-sm z-50 hidden"></div>
-    <aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col border-l border-roseLine">
-        <div class="p-6 border-b border-roseLine flex items-center justify-between bg-blushCanvas">
+    <!-- SLIDE-OVER SHOPPING BAG DRAWER -->
+    <div id="cartOverlay" onclick="closeCart()" class="fixed inset-0 z-50 hidden bg-midnight/40 backdrop-blur-sm"></div>
+    <aside id="cartDrawer" class="fixed right-0 top-0 z-50 flex h-full w-full max-w-md translate-x-full flex-col bg-white shadow-2xl transition-transform duration-300 ease-out">
+        <div class="flex items-center justify-between border-b border-roseLine/60 px-6 py-5">
             <div>
-                <h3 class="text-xl font-bold text-ink">Your Beauty Bag</h3>
-                <p id="cartModeSubtitle" class="text-xs text-rosePrimary font-medium">Retail Pricing Active</p>
+                <h2 class="text-lg font-extrabold text-midnight">Your Bag</h2>
+                <p id="cartModeLabel" class="text-[11px] font-semibold text-rosePrimary">Retail Pricing Active</p>
             </div>
-            <button onclick="closeCart()" class="w-9 h-9 rounded-full bg-white border border-roseLine flex items-center justify-center hover:border-rosePrimary text-ink">
-                <i class="fa-solid fa-xmark"></i>
+            <button onclick="closeCart()" aria-label="Close bag" class="flex h-9 w-9 items-center justify-center rounded-full bg-blushCard text-midnight hover:bg-rosePrimary hover:text-white transition">
+                <i class="fa-solid fa-xmark text-sm"></i>
             </button>
         </div>
 
-        <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-3.5"></div>
+        <div id="cartItems" class="flex-1 overflow-y-auto px-6 py-5 space-y-4">
+            <!-- Cart items rendered here -->
+        </div>
 
-        <div class="p-5 bg-blushCanvas border-t border-roseLine space-y-3.5">
-            <div id="savingsPill" class="hidden px-4 py-2.5 rounded-2xl bg-blushDeep text-rosePrimary text-xs font-semibold flex items-center justify-between">
-                <span><i class="fa-solid fa-sparkles mr-1.5"></i> Wholesale Savings</span>
-                <span id="savingsAmount">£0.00</span>
+        <div class="border-t border-roseLine/60 bg-blushCanvas/60 px-6 py-5 space-y-4">
+            <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-wider text-inkMuted">Subtotal</span>
+                <span id="cartSubtotal" class="text-xl font-extrabold text-midnight">£0.00</span>
             </div>
-            <div class="flex justify-between text-sm font-semibold text-ink">
-                <span>Subtotal</span>
-                <span id="cartSubtotal">£0.00</span>
-            </div>
-            <button onclick="openCheckoutModal()" class="w-full py-3 rounded-full bg-ink text-white text-xs font-semibold uppercase tracking-wider hover:bg-rosePrimary transition-colors">
+            <p class="text-[11px] text-inkMuted">Shipping & wholesale discounts are calculated at checkout.</p>
+            <button onclick="checkoutOrder()" class="w-full rounded-full bg-rosePrimary py-3.5 text-xs font-bold uppercase tracking-wider text-white shadow-lg transition hover:bg-roseHover">
                 Proceed to Checkout
             </button>
-            <button onclick="orderViaWhatsApp()" class="w-full py-2.5 rounded-full bg-[#25D366] text-white text-xs font-semibold uppercase tracking-wider hover:brightness-95 transition-all flex items-center justify-center gap-2">
-                <i class="fa-brands fa-whatsapp text-sm"></i> Order via WhatsApp
-            </button>
         </div>
     </aside>
 
-    <!-- ===== CHECKOUT MODAL ===== -->
-    <div id="checkoutModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/50 backdrop-blur-sm">
-        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-roseLine relative">
-            <button onclick="closeCheckoutModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-blushCanvas flex items-center justify-center hover:text-rosePrimary">
-                <i class="fa-solid fa-xmark"></i>
+    <!-- WHOLESALE INQUIRY MODAL -->
+    <div id="inquiryModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-midnight/40 backdrop-blur-sm p-4">
+        <div class="w-full max-w-md rounded-[2.2rem] bg-white p-8 shadow-2xl border border-roseLine relative">
+            <button onclick="closeInquiryModal()" aria-label="Close modal" class="absolute top-5 right-5 flex h-8 w-8 items-center justify-center rounded-full bg-blushCard text-midnight hover:bg-rosePrimary hover:text-white transition">
+                <i class="fa-solid fa-xmark text-xs"></i>
             </button>
-            <div id="checkoutFormView">
-                <span class="font-condensed uppercase text-xs tracking-widest text-rosePrimary font-medium">Order Confirmation</span>
-                <h3 class="text-2xl font-bold text-ink mt-1 mb-4">Complete Your Order</h3>
-                <form onsubmit="submitOrder(event)" class="space-y-3">
-                    <input type="text" required placeholder="Full Name" class="w-full px-4 py-2.5 rounded-xl bg-blushCanvas border border-roseLine text-xs focus:outline-none focus:border-rosePrimary">
-                    <input type="tel" required placeholder="Phone / WhatsApp Number" class="w-full px-4 py-2.5 rounded-xl bg-blushCanvas border border-roseLine text-xs focus:outline-none focus:border-rosePrimary">
-                    <textarea required rows="2" placeholder="Delivery Address (or type Store Pickup)" class="w-full px-4 py-2.5 rounded-xl bg-blushCanvas border border-roseLine text-xs focus:outline-none focus:border-rosePrimary"></textarea>
-                    <div class="p-3 rounded-xl bg-blushCard text-xs flex justify-between items-center">
-                        <span>Total (<span id="coMode">Retail</span>):</span>
-                        <strong id="coTotal" class="text-base text-rosePrimary font-bold">£0.00</strong>
-                    </div>
-                    <button type="submit" class="w-full py-3 rounded-full bg-ink text-white text-xs font-semibold uppercase tracking-wider hover:bg-rosePrimary transition-colors">
-                        Confirm Order
-                    </button>
-                </form>
-            </div>
-            <div id="checkoutSuccessView" class="hidden text-center py-6 space-y-3">
-                <div class="w-14 h-14 rounded-full bg-blushCard text-rosePrimary mx-auto flex items-center justify-center text-2xl">
-                    <i class="fa-solid fa-check"></i>
-                </div>
-                <h3 class="text-xl font-bold text-ink">Order Confirmed!</h3>
-                <p class="text-xs text-inkMuted">Thank you for shopping with Joline Beauty HUB. Our team will reach out shortly.</p>
-                <p id="orderRef" class="font-mono text-xs bg-blushCanvas border border-roseLine py-1.5 px-4 rounded-full inline-block text-rosePrimary"></p>
-                <div class="pt-2">
-                    <button onclick="closeCheckoutModal()" class="px-6 py-2 rounded-full bg-ink text-white text-xs font-semibold">Continue Shopping</button>
-                </div>
-            </div>
+            <span class="font-condensed text-[11px] uppercase tracking-[0.2em] text-rosePrimary font-semibold">B2B & Stockists</span>
+            <h3 class="text-2xl font-extrabold text-midnight mt-1">Wholesale Inquiry</h3>
+            <p class="text-xs text-inkMuted mt-1">Need larger carton quantities or custom sourcing? Message our London team.</p>
+            <form onsubmit="handleInquirySubmit(event)" class="mt-5 space-y-3">
+                <input type="text" required placeholder="Your Name / Business Name" class="w-full rounded-2xl border border-roseLine bg-blushCanvas/50 px-4 py-3 text-xs outline-none focus:border-rosePrimary">
+                <input type="email" required placeholder="Email Address" class="w-full rounded-2xl border border-roseLine bg-blushCanvas/50 px-4 py-3 text-xs outline-none focus:border-rosePrimary">
+                <textarea rows="3" required placeholder="Brands or products you'd like to source..." class="w-full rounded-2xl border border-roseLine bg-blushCanvas/50 px-4 py-3 text-xs outline-none focus:border-rosePrimary"></textarea>
+                <button type="submit" class="w-full rounded-full bg-rosePrimary py-3.5 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-roseHover">Send Request</button>
+            </form>
         </div>
     </div>
 
-    <!-- TOAST -->
-    <div id="toast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-ink text-white px-5 py-2.5 rounded-full shadow-xl text-xs font-medium flex items-center gap-2 toast-animate">
-        <i class="fa-solid fa-check-circle text-rosePrimary"></i>
-        <span id="toastMsg">Added to bag</span>
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="fixed bottom-6 left-1/2 z-[60] hidden -translate-x-1/2 rounded-full bg-midnight px-5 py-2.5 text-xs font-semibold text-white shadow-xl toast-animate">
+        Added to bag
     </div>
 
     <script>
-        // ===== PRODUCT DATA (same as main, in £) =====
+        // 12 Curated US, UK & Korean Products — Prices in Pounds (£)
         const products = [
-            { id: 1, name: "Snail Mucin Essence", brand: "COSRX", origin: "KR", category: "Skincare", retail: 19.50, wholesale: 13.50, moq: 6, spec: "96% Mucin", component: "Snail Secretion Filtrate", capability: "Repairs dull skin barrier & delivers lasting glass-skin hydration.", img: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80", desc: "Lightweight hydrating Korean essence formulated with 96.3% snail mucin to calm redness and restore luminous bounce.", stock: 45 },
-            { id: 2, name: "Rice Glow Serum", brand: "Beauty of Joseon", origin: "KR", category: "Skincare", retail: 16.50, wholesale: 11.00, moq: 6, spec: "Rice + Probiotics", component: "30% Rice Extract", capability: "Deeply nourishes, evens tone & imparts a soft radiant glow.", img: "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=600&q=80", desc: "Soothing Korean serum enriched with fermented rice water and alpha-arbutin for brighter, balanced skin.", stock: 32 },
-            { id: 3, name: "Niacinamide 10% Drops", brand: "Paula's Choice", origin: "US", category: "Skincare", retail: 28.00, wholesale: 20.00, moq: 5, spec: "10% Niacinamide", component: "Niacinamide 10%", capability: "Visibly refines enlarged pores, balances sebum & smooths texture.", img: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80", desc: "Concentrated US booster fluid that targets uneven skin tone, excess shine, and rough texture.", stock: 28 },
-            { id: 4, name: "Barrier Repair Cream", brand: "CeraVe", origin: "US", category: "Skincare", retail: 18.00, wholesale: 12.50, moq: 6, spec: "3 Ceramides", component: "Ceramide Complex", capability: "Restores protective lipid barrier & locks in 24-hour moisture.", img: "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=600&q=80", desc: "Rich, non-greasy moisturizer developed with US dermatologists for dry and sensitive skin types.", stock: 60 },
-            { id: 5, name: "Peptide Lip Treatment", brand: "Summer Fridays", origin: "US", category: "Makeup", retail: 19.50, wholesale: 14.00, moq: 6, spec: "Shea + Peptides", component: "Peptide Complex", capability: "Plumps, softens & leaves a high-shine rosy tint without stickiness.", img: "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80", desc: "Silky, nourishing lip butter balm delivering cushiony moisture and a subtle editorial sheen.", stock: 22 },
-            { id: 6, name: "Vitamin C Brightening Fluid", brand: "Medik8", origin: "UK", category: "Skincare", retail: 48.00, wholesale: 34.00, moq: 4, spec: "Vitamin C + E", component: "Stabilized Vitamin C", capability: "Boosts radiance, fades dark spots & shields from free radicals.", img: "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80", desc: "British clinic-grade antioxidant serum formulated for luminous, firm, and even-toned skin.", stock: 18 },
-            { id: 7, name: "Rose Quartz Gua Sha Set", brand: "Joline Luxe Tools", origin: "KR", category: "Tools", retail: 18.00, wholesale: 11.00, moq: 10, spec: "Authentic Quartz", component: "Natural Rose Quartz", capability: "Promotes lymphatic drainage, depuffs & boosts serum absorption.", img: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=600&q=80", desc: "Hand-carved pink stone sculpting duo designed for relaxing facial massage and jawline contouring.", stock: 50 },
-            { id: 8, name: "Bond-Repair Hair Oil", brand: "Olaplex", origin: "US", category: "Haircare", retail: 25.00, wholesale: 17.50, moq: 6, spec: "Heat Protect 450°F", component: "Bis-Aminopropyl Dimaleate", capability: "Strengthens damaged strands, tames frizz & adds mirror shine.", img: "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=600&q=80", desc: "Weightless styling oil that repairs broken bonds and leaves hair silky and soft.", stock: 35 },
-            { id: 9, name: "Dewy Blush Stick", brand: "Charlotte Tilbury", origin: "UK", category: "Makeup", retail: 30.00, wholesale: 21.50, moq: 5, spec: "Satin Rose Finish", component: "Hyaluronic Microspheres", capability: "Melts into skin for a fresh, lifted, naturally flushed cheek.", img: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80", desc: "Creamy UK artistry blush stick that blends effortlessly over bare skin or foundation.", stock: 20 },
-            { id: 10, name: "Sunscreen Fluid SPF 50+", brand: "Round Lab", origin: "KR", category: "Skincare", retail: 17.50, wholesale: 12.00, moq: 6, spec: "No White Cast", component: "Birch Juice + SPF 50+", capability: "Weightless UV protection that hydrates like a calming lotion.", img: "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=600&q=80", desc: "Award-winning Korean daily sunscreen ideal for humid climates and glowing under makeup.", stock: 48 },
-            { id: 11, name: "Retinol Night Cream", brand: "No7 UK", origin: "UK", category: "Skincare", retail: 26.50, wholesale: 18.50, moq: 5, spec: "Buffered Retinol", component: "Buffered Retinol", capability: "Smooths fine lines & firms skin overnight with minimal irritation.", img: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80", desc: "Gentle British overnight renewal cream fortified with soothing peptides and shea butter.", stock: 25 },
-            { id: 12, name: "Hydrating Essence Toner", brand: "Haruharu Wonder", origin: "KR", category: "Skincare", retail: 15.50, wholesale: 10.50, moq: 6, spec: "Fermented Rice", component: "Black Rice Extract", capability: "Drenches thirsty skin with antioxidants & plumps fine lines.", img: "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80", desc: "Cult-favorite Korean fragrance-free toner that preps skin for maximum serum absorption.", stock: 40 }
+            {
+                id: 1,
+                brand: "COSRX",
+                name: "Snail Mucin Essence",
+                category: "Skincare",
+                origin: "KR",
+                retailPrice: 23.40,
+                wholesalePrice: 16.20,
+                moq: 6,
+                badge: "Bestseller",
+                image: "https://i.pinimg.com/736x/c2/72/83/c27283ad80e43383df081fc579cc8914.jpg"
+            },
+            {
+                id: 2,
+                brand: "Beauty of Joseon",
+                name: "Rice Glow Serum",
+                category: "Skincare",
+                origin: "KR",
+                retailPrice: 19.80,
+                wholesalePrice: 13.20,
+                moq: 6,
+                badge: "K-Beauty Glow",
+                image: "https://i.pinimg.com/736x/bb/65/e4/bb65e4be56f672c5a070110b46759c31.jpg"
+            },
+            {
+                id: 3,
+                brand: "Paula's Choice",
+                name: "Niacinamide 10% Drops",
+                category: "Skincare",
+                origin: "US",
+                retailPrice: 33.60,
+                wholesalePrice: 24.00,
+                moq: 5,
+                badge: "Top Rated",
+                image: "https://i.pinimg.com/736x/e1/09/6c/e1096c119f02de432e01ea4df32e6b15.jpg"
+            },
+            {
+                id: 4,
+                brand: "CeraVe",
+                name: "Barrier Repair Cream",
+                category: "Skincare",
+                origin: "US",
+                retailPrice: 21.60,
+                wholesalePrice: 15.00,
+                moq: 6,
+                badge: "Derm Approved",
+                image: "https://i.pinimg.com/736x/ab/3b/53/ab3b532c70a5691ec79100c898da1824.jpg"
+            },
+            {
+                id: 5,
+                brand: "Summer Fridays",
+                name: "Peptide Lip Treatment",
+                category: "Makeup",
+                origin: "US",
+                retailPrice: 23.40,
+                wholesalePrice: 16.80,
+                moq: 6,
+                badge: "Glossy Pick",
+                image: "https://i.pinimg.com/736x/80/bb/92/80bb92366467830d4070e2b4125ee155.jpg"
+            },
+            {
+                id: 6,
+                brand: "Medik8",
+                name: "Vitamin C Brightening Fluid",
+                category: "Skincare",
+                origin: "UK",
+                retailPrice: 57.60,
+                wholesalePrice: 40.80,
+                moq: 4,
+                badge: "Clinical",
+                image: "https://i.pinimg.com/736x/a7/2f/91/a72f916e3e25fab7524f81798e097e72.jpg"
+            },
+            {
+                id: 7,
+                brand: "Joline Luxe Tools",
+                name: "Rose Quartz Gua Sha Set",
+                category: "Tools",
+                origin: "KR",
+                retailPrice: 21.60,
+                wholesalePrice: 13.20,
+                moq: 10,
+                badge: "New",
+                image: "https://i.pinimg.com/1200x/a9/76/ae/a976aee65def9ea16872ab9e7b9fa34d.jpg"
+            },
+            {
+                id: 8,
+                brand: "Olaplex",
+                name: "Bond-Repair Hair Oil",
+                category: "Haircare",
+                origin: "US",
+                retailPrice: 30.00,
+                wholesalePrice: 21.00,
+                moq: 6,
+                badge: "Essential",
+                image: "https://i.pinimg.com/736x/39/30/8c/39308c083b22b4e59a73f56b5f6dd733.jpg"
+            },
+            {
+                id: 9,
+                brand: "Charlotte Tilbury",
+                name: "Dewy Blush Stick",
+                category: "Makeup",
+                origin: "UK",
+                retailPrice: 36.00,
+                wholesalePrice: 25.80,
+                moq: 5,
+                badge: "Glow Pick",
+                image: "https://i.pinimg.com/736x/8c/5b/d9/8c5bd92378e58eb48d549f0d5c43528a.jpg"
+            },
+            {
+                id: 10,
+                brand: "Round Lab",
+                name: "Sunscreen Fluid SPF 50+",
+                category: "Skincare",
+                origin: "KR",
+                retailPrice: 21.00,
+                wholesalePrice: 14.40,
+                moq: 6,
+                badge: "Viral SPF",
+                image: "https://i.pinimg.com/736x/46/45/8d/46458d7b450fda4efdf361c27d555760.jpg"
+            },
+            {
+                id: 11,
+                brand: "No7 UK",
+                name: "Retinol Night Cream",
+                category: "Skincare",
+                origin: "UK",
+                retailPrice: 31.80,
+                wholesalePrice: 22.20,
+                moq: 5,
+                badge: "Night Care",
+                image: "https://i.pinimg.com/1200x/af/d8/19/afd819b607e2f36f925ab4e5018b2989.jpg"
+            },
+            {
+                id: 12,
+                brand: "Haruharu Wonder",
+                name: "Hydrating Essence Toner",
+                category: "Skincare",
+                origin: "KR",
+                retailPrice: 18.60,
+                wholesalePrice: 12.60,
+                moq: 6,
+                badge: "Fragrance Free",
+                image: "https://i.pinimg.com/736x/8a/3e/f7/8a3ef77a245fd159344a18cde6e83b86.jpg"
+            }
         ];
 
-        // ===== STATE =====
-        let mode = 'retail';
+        let isWholesale = false;
+        let currentCategory = 'All';
         let cart = [];
-        let currentView = 'grid';
-        let sortBy = 'featured';
-        let currentPage = 1;
-        const PER_PAGE = 9;
-        let filteredProducts = [...products];
 
-        // ===== INIT =====
-        document.addEventListener('DOMContentLoaded', () => {
-            updateFilterCounts();
-            applyFilters();
-            updateCartUI();
-
-            // Search with debounce
-            let searchTimer;
-            document.getElementById('shopSearch').addEventListener('input', (e) => {
-                clearTimeout(searchTimer);
-                const val = e.target.value;
-                document.getElementById('clearSearchBtn').classList.toggle('hidden', !val);
-                document.getElementById('clearSearchBtn').classList.toggle('flex', !!val);
-                searchTimer = setTimeout(() => applyFilters(), 280);
-            });
-
-            // Mobile menu
-            document.getElementById('mobileMenuBtn').addEventListener('click', () => {
-                document.getElementById('mobileMenu').classList.toggle('hidden');
-            });
-
-            // Reveal observer
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                    }
-                });
-            }, { threshold: 0.08 });
-
-            window.__shopObserver = observer;
-
-            // Close modals on escape
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape') {
-                    closeQuickView();
-                    closeCart();
-                    closeCheckoutModal();
-                    closeMobileFilters();
-                }
-            });
-        });
-
-        // ===== FILTER LOGIC =====
-        function getSelectedOrigins() {
-            const desktop = [...document.querySelectorAll('.origin-filter:checked')].map(el => el.value);
-            const mobile = [...document.querySelectorAll('.origin-filter-mobile:checked')].map(el => el.value);
-            return [...new Set([...desktop, ...mobile])];
-        }
-        function getSelectedCategories() {
-            const desktop = [...document.querySelectorAll('.category-filter:checked')].map(el => el.value);
-            const mobile = [...document.querySelectorAll('.category-filter-mobile:checked')].map(el => el.value);
-            return [...new Set([...desktop, ...mobile])];
-        }
-        function getPriceMax() {
-            const d = document.getElementById('priceMax');
-            return d ? parseFloat(d.value) : 60;
-        }
-        function isInStockOnly() {
-            const d = document.getElementById('inStockToggle');
-            const m = document.getElementById('inStockToggleMobile');
-            return (d && d.checked) || (m && m.checked);
-        }
-        function isMoqOnly() {
-            const d = document.getElementById('moqOnlyToggle');
-            const m = document.getElementById('moqOnlyToggleMobile');
-            return (d && d.checked) || (m && m.checked);
-        }
-        function getSearchQuery() {
-            return (document.getElementById('shopSearch').value || '').toLowerCase().trim();
-        }
-
-        function applyFilters() {
-            const origins = getSelectedOrigins();
-            const categories = getSelectedCategories();
-            const priceMax = getPriceMax();
-            const inStockOnly = isInStockOnly();
-            const moqOnly = isMoqOnly();
-            const q = getSearchQuery();
-
-            filteredProducts = products.filter(p => {
-                if (origins.length && !origins.includes(p.origin)) return false;
-                if (categories.length && !categories.includes(p.category)) return false;
-                const price = mode === 'wholesale' ? p.wholesale : p.retail;
-                if (price > priceMax) return false;
-                if (inStockOnly && !(p.stock > 0)) return false;
-                if (moqOnly && !(p.moq > 0)) return false;
-                if (q) {
-                    const hay = `${p.name} ${p.brand} ${p.spec} ${p.category} ${p.origin} ${p.desc}`.toLowerCase();
-                    if (!hay.includes(q)) return false;
-                }
-                return true;
-            });
-
-            // Sort
-            sortProducts(filteredProducts);
-            currentPage = 1;
-            renderProducts();
-            updateActiveFilterChips();
-            updateResultCounts();
-            updateMobileFilterCount();
-        }
-
-        function sortProducts(list) {
-            if (sortBy === 'price-low') {
-                list.sort((a, b) => (mode === 'wholesale' ? a.wholesale : a.retail) - (mode === 'wholesale' ? b.wholesale : b.retail));
-            } else if (sortBy === 'price-high') {
-                list.sort((a, b) => (mode === 'wholesale' ? b.wholesale : b.retail) - (mode === 'wholesale' ? a.wholesale : a.retail));
-            } else if (sortBy === 'name-az') {
-                list.sort((a, b) => a.name.localeCompare(b.name));
-            } else if (sortBy === 'brand-az') {
-                list.sort((a, b) => a.brand.localeCompare(b.brand));
-            } else {
-                // featured — original order
-                list.sort((a, b) => a.id - b.id);
-            }
-        }
-
-        function applySort(val) {
-            sortBy = val;
-            const d = document.getElementById('sortSelect');
-            const m = document.getElementById('sortSelectMobile');
-            if (d) d.value = val;
-            if (m) m.value = val;
-            applyFilters();
-        }
-
-        function setView(v) {
-            currentView = v;
-            const g = document.getElementById('gridViewBtn');
-            const l = document.getElementById('listViewBtn');
-            if (v === 'grid') {
-                g.classList.add('bg-white', 'shadow-sm');
-                g.classList.remove('text-inkMuted');
-                l.classList.remove('bg-white', 'shadow-sm');
-                l.classList.add('text-inkMuted');
-            } else {
-                l.classList.add('bg-white', 'shadow-sm');
-                l.classList.remove('text-inkMuted');
-                g.classList.remove('bg-white', 'shadow-sm');
-                g.classList.add('text-inkMuted');
-            }
-            renderProducts();
-        }
-
-        function updatePriceRange(val) {
-            const d = document.getElementById('priceMax');
-            const m = document.getElementById('priceMaxMobile');
-            if (d) d.value = val;
-            if (m) m.value = val;
-            document.getElementById('priceMaxLabel').textContent = `£${val}`;
-            const ml = document.getElementById('priceMaxLabelMobile');
-            if (ml) ml.textContent = `£${val}`;
-            applyFilters();
-        }
-
-        function clearSearch() {
-            document.getElementById('shopSearch').value = '';
-            document.getElementById('clearSearchBtn').classList.add('hidden');
-            document.getElementById('clearSearchBtn').classList.remove('flex');
-            applyFilters();
-        }
-
-        function resetAllFilters() {
-            document.querySelectorAll('.origin-filter, .origin-filter-mobile, .category-filter, .category-filter-mobile').forEach(el => el.checked = false);
-            const inStockD = document.getElementById('inStockToggle');
-            const inStockM = document.getElementById('inStockToggleMobile');
-            if (inStockD) inStockD.checked = true;
-            if (inStockM) inStockM.checked = true;
-            const moqD = document.getElementById('moqOnlyToggle');
-            const moqM = document.getElementById('moqOnlyToggleMobile');
-            if (moqD) moqD.checked = false;
-            if (moqM) moqM.checked = false;
-            const priceD = document.getElementById('priceMax');
-            const priceM = document.getElementById('priceMaxMobile');
-            if (priceD) priceD.value = 60;
-            if (priceM) priceM.value = 60;
-            document.getElementById('priceMaxLabel').textContent = '£60';
-            const ml = document.getElementById('priceMaxLabelMobile');
-            if (ml) ml.textContent = '£60';
-            document.getElementById('shopSearch').value = '';
-            document.getElementById('clearSearchBtn').classList.add('hidden');
-            document.getElementById('clearSearchBtn').classList.remove('flex');
-            sortBy = 'featured';
-            const sd = document.getElementById('sortSelect');
-            const sm = document.getElementById('sortSelectMobile');
-            if (sd) sd.value = 'featured';
-            if (sm) sm.value = 'featured';
-            applyFilters();
-            showToast('All filters reset');
-        }
-
-        function updateFilterCounts() {
-            // Origin counts (based on all products)
-            ['US', 'UK', 'KR'].forEach(o => {
-                const count = products.filter(p => p.origin === o).length;
-                document.querySelectorAll(`[data-origin-count="${o}"]`).forEach(el => el.textContent = count);
-            });
-            ['Skincare', 'Haircare', 'Makeup', 'Tools'].forEach(c => {
-                const count = products.filter(p => p.category === c).length;
-                document.querySelectorAll(`[data-category-count="${c}"]`).forEach(el => el.textContent = count);
-            });
-        }
-
-        function updateResultCounts() {
-            const n = filteredProducts.length;
-            const d = document.getElementById('resultCountDesktop');
-            if (d) d.textContent = n;
-            const hero = document.getElementById('productCountHero');
-            if (hero) hero.textContent = n;
-        }
-
-        function updateMobileFilterCount() {
-            let count = 0;
-            count += getSelectedOrigins().length;
-            count += getSelectedCategories().length;
-            if (!isInStockOnly()) count++;
-            if (isMoqOnly()) count++;
-            if (getPriceMax() < 60) count++;
-            if (getSearchQuery()) count++;
-            const el = document.getElementById('mobileFilterCount');
-            if (el) el.textContent = count;
-        }
-
-        function updateActiveFilterChips() {
-            const chips = [];
-            getSelectedOrigins().forEach(o => chips.push({ label: o, type: 'origin', value: o }));
-            getSelectedCategories().forEach(c => chips.push({ label: c, type: 'category', value: c }));
-            if (getPriceMax() < 60) chips.push({ label: `≤ £${getPriceMax()}`, type: 'price' });
-            if (!isInStockOnly()) chips.push({ label: 'Out of Stock', type: 'stock' });
-            if (isMoqOnly()) chips.push({ label: 'MOQ Only', type: 'moq' });
-            const q = getSearchQuery();
-            if (q) chips.push({ label: `"${q}"`, type: 'search' });
-
-            const html = chips.map(c => `
-                <button onclick="removeChip('${c.type}','${c.value || ''}')" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-rosePrimary/10 border border-rosePrimary/30 text-[10px] font-condensed uppercase tracking-wider text-rosePrimary hover:bg-rosePrimary hover:text-white transition-colors">
-                    ${c.label} <i class="fa-solid fa-xmark text-[8px]"></i>
-                </button>
-            `).join('');
-
-            ['activeFiltersDesktop', 'activeFiltersDesktopBar', 'activeFiltersMobile', 'activeFiltersMobileDrawer'].forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.innerHTML = html;
-            });
-        }
-
-        function removeChip(type, value) {
-            if (type === 'origin') {
-                document.querySelectorAll(`.origin-filter, .origin-filter-mobile`).forEach(el => {
-                    if (el.value === value) el.checked = false;
-                });
-            } else if (type === 'category') {
-                document.querySelectorAll(`.category-filter, .category-filter-mobile`).forEach(el => {
-                    if (el.value === value) el.checked = false;
-                });
-            } else if (type === 'price') {
-                const d = document.getElementById('priceMax');
-                const m = document.getElementById('priceMaxMobile');
-                if (d) d.value = 60;
-                if (m) m.value = 60;
-                document.getElementById('priceMaxLabel').textContent = '£60';
-                const ml = document.getElementById('priceMaxLabelMobile');
-                if (ml) ml.textContent = '£60';
-            } else if (type === 'stock') {
-                const d = document.getElementById('inStockToggle');
-                const m = document.getElementById('inStockToggleMobile');
-                if (d) d.checked = true;
-                if (m) m.checked = true;
-            } else if (type === 'moq') {
-                const d = document.getElementById('moqOnlyToggle');
-                const m = document.getElementById('moqOnlyToggleMobile');
-                if (d) d.checked = false;
-                if (m) m.checked = false;
-            } else if (type === 'search') {
-                document.getElementById('shopSearch').value = '';
-                document.getElementById('clearSearchBtn').classList.add('hidden');
-                document.getElementById('clearSearchBtn').classList.remove('flex');
-            }
-            applyFilters();
-        }
-
-        // ===== RENDER PRODUCTS =====
-        function renderProducts() {
-            const container = document.getElementById('productContainer');
-            const empty = document.getElementById('emptyState');
-            const loadMore = document.getElementById('loadMoreWrap');
-
-            if (filteredProducts.length === 0) {
-                container.innerHTML = '';
-                empty.classList.remove('hidden');
-                loadMore.classList.add('hidden');
-                return;
-            }
-            empty.classList.add('hidden');
-
-            const start = 0;
-            const end = currentPage * PER_PAGE;
-            const pageItems = filteredProducts.slice(start, end);
-
-            const gridClass = currentView === 'grid'
-                ? 'grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5'
-                : 'flex flex-col gap-4';
-            container.className = gridClass;
-
-            container.innerHTML = pageItems.map(p => {
-                const price = mode === 'wholesale' ? p.wholesale : p.retail;
-                const savings = (p.retail - p.wholesale).toFixed(2);
-
-                if (currentView === 'list') {
-                    return `
-                    <article class="shop-reveal product-card-shop p-4 flex gap-4 items-center">
-                        <div onclick="openQuickView(${p.id})" class="relative w-28 h-28 sm:w-32 sm:h-32 rounded-2xl overflow-hidden bg-blushCanvas cursor-pointer shrink-0">
-                            <img src="${p.img}" onerror="this.onerror=null;this.src='https://placehold.co/300x300/FDEEF3/D6336C?text=${encodeURIComponent(p.name)}';" alt="${p.name}" class="product-img-shop w-full h-full object-cover" loading="lazy">
-                        </div>
-                        <div class="flex-1 min-w-0">
-                            <div class="flex items-center gap-2 mb-1">
-                                <span class="px-2 py-0.5 rounded-full bg-blushCard border border-roseLine text-[9px] font-condensed uppercase tracking-wider text-rosePrimary font-semibold">${p.origin}</span>
-                                <span class="font-condensed uppercase text-[10px] tracking-widest text-inkMuted">${p.brand}</span>
-                            </div>
-                            <h3 onclick="openQuickView(${p.id})" class="font-bold text-ink text-sm cursor-pointer hover:text-rosePrimary transition-colors truncate">${p.name}</h3>
-                            <p class="text-[11px] text-inkMuted mt-0.5">${p.spec}</p>
-                            <div class="flex items-center gap-1 mt-1">
-                                <span class="star-filled text-[10px]">★★★★★</span>
-                                <span class="text-[9px] text-inkMuted">(128)</span>
-                            </div>
-                        </div>
-                        <div class="text-right shrink-0">
-                            <p class="text-lg font-extrabold text-ink">£${price.toFixed(2)}</p>
-                            ${mode === 'wholesale' ? `<p class="text-[10px] text-inkMuted line-through">£${p.retail.toFixed(2)}</p>` : `<p class="text-[10px] text-rosePrimary font-medium">Wholesale: £${p.wholesale.toFixed(2)}</p>`}
-                            <button onclick="addToCart(${p.id})" class="mt-2 add-btn-elevated px-4 py-2 rounded-full bg-ink text-white text-[11px] font-semibold uppercase tracking-wider hover:bg-rosePrimary transition-colors">
-                                Add ${mode === 'wholesale' ? `(${p.moq})` : ''}
-                            </button>
-                        </div>
-                    </article>`;
-                }
-
-                return `
-                <article class="shop-reveal product-card-shop p-4 flex flex-col justify-between">
-                    <div>
-                        <div onclick="openQuickView(${p.id})" class="relative aspect-square rounded-2xl overflow-hidden bg-blushCanvas cursor-pointer mb-3.5">
-                            <img src="${p.img}" onerror="this.onerror=null;this.src='https://placehold.co/400x400/FDEEF3/D6336C?text=${encodeURIComponent(p.name)}';" alt="${p.name}" class="product-img-shop w-full h-full object-cover" loading="lazy">
-                            <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-white/90 backdrop-blur-sm border border-roseLine text-[10px] font-condensed uppercase tracking-wider text-rosePrimary font-semibold">${p.origin} • ${p.category}</span>
-                            ${mode === 'wholesale' ? `<span class="badge-pulse absolute bottom-3 right-3 px-2.5 py-0.5 rounded-full bg-ink text-white text-[10px] font-condensed uppercase tracking-wider">MOQ ${p.moq}+</span>` : ''}
-                            ${p.stock < 25 ? `<span class="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-rosePrimary text-white text-[9px] font-condensed uppercase tracking-wider">Low Stock</span>` : ''}
-                        </div>
-                        <p class="font-condensed uppercase text-[10px] tracking-widest text-inkMuted">${p.brand}</p>
-                        <h3 onclick="openQuickView(${p.id})" class="font-bold text-ink text-sm leading-snug mt-0.5 cursor-pointer hover:text-rosePrimary transition-colors">${p.name}</h3>
-                        <div class="flex items-center gap-1 mt-1">
-                            <span class="star-filled text-[10px]">★★★★★</span>
-                            <span class="text-[9px] text-inkMuted">(128)</span>
-                        </div>
-                        <p class="text-[11px] text-inkMuted mt-0.5">${p.spec}</p>
-                    </div>
-
-                    <div class="mt-4 pt-3 border-t border-roseLine/70 flex items-center justify-between gap-2">
-                        <div>
-                            <p class="text-lg font-extrabold text-ink">£${price.toFixed(2)}</p>
-                            ${mode === 'wholesale' ? `<p class="text-[10px] text-inkMuted line-through">£${p.retail.toFixed(2)}</p>` : `<p class="text-[10px] text-rosePrimary font-medium">Wholesale: £${p.wholesale.toFixed(2)}</p>`}
-                        </div>
-                        <button onclick="addToCart(${p.id})" class="add-btn-elevated px-4 py-2 rounded-full bg-ink text-white text-[11px] font-semibold uppercase tracking-wider hover:bg-rosePrimary transition-colors">
-                            Add ${mode === 'wholesale' ? `(${p.moq})` : ''}
-                        </button>
-                    </div>
-                </article>`;
-            }).join('');
-
-            // Load more visibility
-            if (end < filteredProducts.length) {
-                loadMore.classList.remove('hidden');
-            } else {
-                loadMore.classList.add('hidden');
-            }
-
-            // Re-observe
-            if (window.__shopObserver) {
-                document.querySelectorAll('.shop-reveal').forEach(el => window.__shopObserver.observe(el));
-            }
-        }
-
-        function loadMore() {
-            currentPage++;
-            renderProducts();
-        }
-
-        // ===== PRICING MODE =====
+        // Toggle Retail / Wholesale Mode
         function togglePricingMode() {
-            mode = mode === 'retail' ? 'wholesale' : 'retail';
+            isWholesale = !isWholesale;
             const thumb = document.getElementById('toggleThumb');
-            const lr = document.getElementById('labelRetail');
-            const lw = document.getElementById('labelWholesale');
-            const cartSub = document.getElementById('cartModeSubtitle');
-            const heroMode = document.getElementById('modeLabelHero');
+            const labelRetail = document.getElementById('labelRetail');
+            const labelWholesale = document.getElementById('labelWholesale');
+            const modeBanner = document.getElementById('modeBannerText');
+            const cartModeLabel = document.getElementById('cartModeLabel');
 
-            if (mode === 'wholesale') {
+            if (isWholesale) {
                 thumb.style.transform = 'translateX(100%)';
-                lr.classList.replace('text-white', 'text-ink');
-                lw.classList.replace('text-ink', 'text-white');
-                cartSub.textContent = 'Wholesale Savings Active';
-                if (heroMode) heroMode.textContent = 'Wholesale';
-                showToast('Wholesale pricing enabled (Bulk MOQ)');
+                labelRetail.classList.replace('text-white', 'text-[#71658e]');
+                labelWholesale.classList.replace('text-[#71658e]', 'text-white');
+                modeBanner.textContent = 'Wholesale Mode — MOQ Tiers Unlocked';
+                cartModeLabel.textContent = 'Wholesale MOQ Pricing Active';
+                showToast('Wholesale pricing unlocked!');
             } else {
                 thumb.style.transform = 'translateX(0%)';
-                lr.classList.replace('text-ink', 'text-white');
-                lw.classList.replace('text-white', 'text-ink');
-                cartSub.textContent = 'Retail Pricing Active';
-                if (heroMode) heroMode.textContent = 'Retail';
-                showToast('Retail pricing enabled (Single Unit)');
+                labelRetail.classList.replace('text-[#71658e]', 'text-white');
+                labelWholesale.classList.replace('text-white', 'text-[#71658e]');
+                modeBanner.textContent = 'Retail Mode — Single Units';
+                cartModeLabel.textContent = 'Retail Pricing Active';
+                showToast('Switched to Retail pricing');
             }
-            applyFilters();
-            updateCartUI();
+            renderProducts();
+            renderCart();
         }
 
-        // ===== CART =====
+        // Category filter
+        function setCategory(cat) {
+            currentCategory = cat;
+            document.querySelectorAll('#categoryFilters button').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.cat === cat);
+            });
+            renderProducts();
+        }
+
+        function resetFilters() {
+            document.getElementById('searchInput').value = '';
+            document.getElementById('originFilter').value = 'All';
+            setCategory('All');
+        }
+
+        // Render Products
+        function renderProducts() {
+            const query = document.getElementById('searchInput').value.trim().toLowerCase();
+            const origin = document.getElementById('originFilter').value;
+            const grid = document.getElementById('productGrid');
+            const emptyState = document.getElementById('emptyState');
+
+            const filtered = products.filter(p => {
+                const matchCat = currentCategory === 'All' || p.category === currentCategory;
+                const matchOrigin = origin === 'All' || p.origin === origin;
+                const matchSearch = p.name.toLowerCase().includes(query) || p.brand.toLowerCase().includes(query);
+                return matchCat && matchOrigin && matchSearch;
+            });
+
+            document.getElementById('productCount').textContent = `${filtered.length} ${filtered.length === 1 ? 'Item' : 'Items'}`;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+            emptyState.classList.add('hidden');
+
+            grid.innerHTML = filtered.map(p => {
+                const price = isWholesale ? p.wholesalePrice : p.retailPrice;
+                return `
+                    <article class="cloud-card-elevated flex flex-col">
+                        <div class="relative aspect-[4/4] w-full overflow-hidden bg-blushCard">
+                            <img src="${p.image}" alt="${p.brand} ${p.name}" class="product-img h-full w-full object-cover">
+                            <span class="absolute left-3.5 top-3.5 rounded-full bg-white/90 px-3 py-1 text-[9px] font-condensed uppercase tracking-[0.16em] text-midnight font-semibold shadow-sm">
+                                ${p.origin} • ${p.badge}
+                            </span>
+                            ${isWholesale ? `
+                                <span class="absolute right-3.5 bottom-3.5 rounded-full bg-midnight px-3 py-1 text-[9px] font-bold uppercase tracking-wider text-white shadow">
+                                    MOQ ${p.moq}
+                                </span>
+                            ` : ''}
+                        </div>
+                        <div class="flex flex-1 flex-col p-5">
+                            <p class="text-[10px] font-condensed uppercase tracking-[0.18em] text-rosePrimary font-semibold">${p.brand}</p>
+                            <h3 class="mt-1 text-sm font-bold text-midnight leading-snug line-clamp-2">${p.name}</h3>
+                            <div class="mt-auto pt-4 flex items-center justify-between">
+                                <div>
+                                    <p class="text-lg font-extrabold text-midnight">£${price.toFixed(2)}</p>
+                                    <p class="text-[10px] text-inkMuted">${isWholesale ? 'per unit (wholesale)' : 'single unit'}</p>
+                                </div>
+                                <button onclick="addToCart(${p.id})" class="flex h-10 items-center gap-1.5 rounded-full bg-rosePrimary px-4 text-[11px] font-bold text-white shadow-sm transition hover:bg-roseHover hover:scale-105">
+                                    <i class="fa-solid fa-plus text-[9px]"></i> Add
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // Cart Logic
         function addToCart(id) {
-            const p = products.find(x => x.id === id);
-            if (!p) return;
-            const qtyToAdd = mode === 'wholesale' ? p.moq : 1;
-            const existing = cart.find(i => i.id === id);
-            if (existing) existing.qty += qtyToAdd;
-            else cart.push({ id: p.id, qty: qtyToAdd });
-            updateCartUI();
-            showToast(`Added ${qtyToAdd}× ${p.name} to bag`);
+            const product = products.find(p => p.id === id);
+            const qtyToAdd = isWholesale ? product.moq : 1;
+            const existing = cart.find(item => item.id === id);
+
+            if (existing) {
+                existing.qty += qtyToAdd;
+            } else {
+                cart.push({ id: product.id, qty: qtyToAdd });
+            }
+            updateCartBadge();
+            renderCart();
+            showToast(`Added ${qtyToAdd}× ${product.brand} to bag`);
         }
 
-        function updateQty(id, delta) {
+        function changeQty(id, delta) {
             const item = cart.find(i => i.id === id);
             if (!item) return;
             item.qty += delta;
-            if (item.qty <= 0) cart = cart.filter(i => i.id !== id);
-            updateCartUI();
-        }
-
-        function removeFromCart(id) {
-            cart = cart.filter(i => i.id !== id);
-            updateCartUI();
-        }
-
-        function calculateTotals() {
-            let subtotal = 0, retailTotal = 0, count = 0;
-            cart.forEach(item => {
-                const p = products.find(x => x.id === item.id);
-                if (!p) return;
-                count += item.qty;
-                retailTotal += p.retail * item.qty;
-                subtotal += (mode === 'wholesale' ? p.wholesale : p.retail) * item.qty;
-            });
-            return { subtotal, retailTotal, savings: Math.max(0, retailTotal - subtotal), count };
-        }
-
-        function updateCartUI() {
-            const container = document.getElementById('cartItemsContainer');
-            const { subtotal, savings, count } = calculateTotals();
-            document.getElementById('cartCount').textContent = count;
-            document.getElementById('cartSubtotal').textContent = `£${subtotal.toFixed(2)}`;
-
-            const savingsPill = document.getElementById('savingsPill');
-            if (mode === 'wholesale' && savings > 0) {
-                savingsPill.classList.remove('hidden');
-                document.getElementById('savingsAmount').textContent = `-£${savings.toFixed(2)}`;
-            } else {
-                savingsPill.classList.add('hidden');
+            if (item.qty <= 0) {
+                cart = cart.filter(i => i.id !== id);
             }
+            updateCartBadge();
+            renderCart();
+        }
 
+        function updateCartBadge() {
+            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+            document.getElementById('cartCount').textContent = totalQty;
+        }
+
+        function renderCart() {
+            const container = document.getElementById('cartItems');
             if (cart.length === 0) {
                 container.innerHTML = `
-                    <div class="text-center py-16 text-inkMuted space-y-2">
-                        <i class="fa-solid fa-bag-shopping text-3xl text-roseLine"></i>
-                        <p class="text-sm font-semibold text-ink">Your bag is empty</p>
-                        <p class="text-xs">Add US, UK, or Korean essentials to get started.</p>
-                    </div>`;
+                    <div class="py-16 text-center">
+                        <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-blushCard text-rosePrimary text-xl mb-3">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                        <p class="text-sm font-bold text-midnight">Your bag is empty</p>
+                        <p class="text-xs text-inkMuted mt-1">Add your favourite US, UK & K-Beauty essentials.</p>
+                    </div>
+                `;
+                document.getElementById('cartSubtotal').textContent = '£0.00';
                 return;
             }
 
+            let subtotal = 0;
             container.innerHTML = cart.map(item => {
-                const p = products.find(x => x.id === item.id);
-                const unitPrice = mode === 'wholesale' ? p.wholesale : p.retail;
+                const p = products.find(prod => prod.id === item.id);
+                const unitPrice = isWholesale ? p.wholesalePrice : p.retailPrice;
+                subtotal += unitPrice * item.qty;
                 return `
-                <div class="flex gap-3 p-3 rounded-2xl bg-blushCanvas border border-roseLine">
-                    <img src="${p.img}" alt="${p.name}" class="w-16 h-16 rounded-xl object-cover bg-white shrink-0">
-                    <div class="flex-1 min-w-0">
-                        <div class="flex items-start justify-between gap-2">
-                            <h4 class="text-xs font-bold text-ink truncate">${p.name}</h4>
-                            <button onclick="removeFromCart(${p.id})" class="text-inkMuted hover:text-rosePrimary text-xs"><i class="fa-solid fa-trash-can"></i></button>
+                    <div class="flex items-center gap-3 rounded-2xl border border-roseLine/60 bg-blushCanvas/40 p-3">
+                        <img src="${p.image}" alt="${p.name}" class="h-16 w-16 rounded-xl object-cover shrink-0">
+                        <div class="flex-1 min-w-0">
+                            <p class="text-[10px] font-condensed uppercase tracking-wider text-rosePrimary font-semibold">${p.brand}</p>
+                            <p class="text-xs font-bold text-midnight truncate">${p.name}</p>
+                            <p class="text-xs font-extrabold text-midnight mt-0.5">£${(unitPrice * item.qty).toFixed(2)}</p>
                         </div>
-                        <p class="text-[10px] text-inkMuted font-condensed uppercase">${p.brand} • £${unitPrice.toFixed(2)}/ea</p>
-                        <div class="flex items-center justify-between mt-2">
-                            <div class="flex items-center gap-2 bg-white border border-roseLine rounded-full px-2 py-0.5">
-                                <button onclick="updateQty(${p.id}, -1)" class="text-xs px-1 hover:text-rosePrimary">−</button>
-                                <span class="text-xs font-bold w-5 text-center">${item.qty}</span>
-                                <button onclick="updateQty(${p.id}, 1)" class="text-xs px-1 hover:text-rosePrimary">+</button>
-                            </div>
-                            <span class="text-xs font-bold text-ink">£${(unitPrice * item.qty).toFixed(2)}</span>
+                        <div class="flex items-center gap-1.5 rounded-full bg-white border border-roseLine px-2 py-1">
+                            <button onclick="changeQty(${p.id}, -1)" class="h-5 w-5 text-xs font-bold text-midnight hover:text-rosePrimary">-</button>
+                            <span class="min-w-[18px] text-center text-xs font-bold">${item.qty}</span>
+                            <button onclick="changeQty(${p.id}, 1)" class="h-5 w-5 text-xs font-bold text-midnight hover:text-rosePrimary">+</button>
                         </div>
                     </div>
-                </div>`;
+                `;
             }).join('');
+
+            document.getElementById('cartSubtotal').textContent = `£${subtotal.toFixed(2)}`;
         }
 
         function openCart() {
@@ -1437,108 +674,50 @@
             document.getElementById('cartOverlay').classList.add('hidden');
             document.getElementById('cartDrawer').classList.add('translate-x-full');
         }
-
-        // ===== QUICK VIEW =====
-        function openQuickView(id) {
-            const p = products.find(x => x.id === id);
-            if (!p) return;
-            document.getElementById('qvImg').src = p.img;
-            document.getElementById('qvImg').alt = p.name;
-            document.getElementById('qvOrigin').textContent = `${p.origin} • ${p.category}`;
-            document.getElementById('qvBrand').textContent = p.brand;
-            document.getElementById('qvName').textContent = p.name;
-            document.getElementById('qvDesc').textContent = p.desc;
-            document.getElementById('qvRetail').textContent = `£${p.retail.toFixed(2)}`;
-            document.getElementById('qvWholesale').textContent = `£${p.wholesale.toFixed(2)}`;
-            document.getElementById('qvMoq').textContent = `MOQ: ${p.moq} units`;
-            document.getElementById('qvComp').textContent = p.component;
-            document.getElementById('qvCap').textContent = p.capability;
-            document.getElementById('qvAddBtn').onclick = () => {
-                addToCart(p.id);
-                closeQuickView();
-                openCart();
-            };
-            const modal = document.getElementById('quickViewModal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-        function closeQuickView() {
-            const modal = document.getElementById('quickViewModal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        // ===== CHECKOUT =====
-        function openCheckoutModal() {
+        function checkoutOrder() {
             if (cart.length === 0) {
                 showToast('Add an item to your bag first');
                 return;
             }
-            const { subtotal } = calculateTotals();
-            document.getElementById('coMode').textContent = mode === 'wholesale' ? 'Wholesale' : 'Retail';
-            document.getElementById('coTotal').textContent = `£${subtotal.toFixed(2)}`;
-            document.getElementById('checkoutFormView').classList.remove('hidden');
-            document.getElementById('checkoutSuccessView').classList.add('hidden');
-            closeCart();
-            const modal = document.getElementById('checkoutModal');
+            alert(`Order ready! Mode: ${isWholesale ? 'Wholesale' : 'Retail'}. Total: ${document.getElementById('cartSubtotal').textContent}. Connect your payment gateway or WhatsApp checkout here.`);
+        }
+
+        // Inquiry Modal
+        function openInquiryModal() {
+            const modal = document.getElementById('inquiryModal');
             modal.classList.remove('hidden');
             modal.classList.add('flex');
         }
-        function closeCheckoutModal() {
-            const modal = document.getElementById('checkoutModal');
+        function closeInquiryModal() {
+            const modal = document.getElementById('inquiryModal');
             modal.classList.add('hidden');
             modal.classList.remove('flex');
         }
-        function submitOrder(e) {
+        function handleInquirySubmit(e) {
             e.preventDefault();
-            const ref = 'JB-' + Math.floor(100000 + Math.random() * 900000);
-            document.getElementById('orderRef').textContent = `Ref: ${ref}`;
-            document.getElementById('checkoutFormView').classList.add('hidden');
-            document.getElementById('checkoutSuccessView').classList.remove('hidden');
-            cart = [];
-            updateCartUI();
+            showToast('Wholesale inquiry sent!');
+            e.target.reset();
+            closeInquiryModal();
         }
 
-        function orderViaWhatsApp() {
-            if (cart.length === 0) {
-                showToast('Add items to your bag first');
-                return;
-            }
-            const { subtotal } = calculateTotals();
-            const lines = cart.map(item => {
-                const p = products.find(x => x.id === item.id);
-                const price = mode === 'wholesale' ? p.wholesale : p.retail;
-                return `• ${item.qty}× ${p.name} (${p.brand}) — £${(price * item.qty).toFixed(2)}`;
-            }).join('\n');
-            const msg = encodeURIComponent(`Hello Joline Beauty HUB! I'd like to place a *${mode.toUpperCase()}* order:\n\n${lines}\n\n*Total: £${subtotal.toFixed(2)}*`);
-            window.open(`https://wa.me/442000000000?text=${msg}`, '_blank');
-        }
-
-        // ===== MOBILE FILTERS =====
-        function openMobileFilters() {
-            document.getElementById('mobileFilterOverlay').classList.add('active');
-            document.getElementById('mobileFilterDrawer').classList.add('active');
-        }
-        function closeMobileFilters() {
-            document.getElementById('mobileFilterOverlay').classList.remove('active');
-            document.getElementById('mobileFilterDrawer').classList.remove('active');
-        }
-
-        // ===== MISC =====
-        function focusSearch() {
-            const el = document.getElementById('shopSearch');
-            el.focus();
-            el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }
-
+        // Toast helper
         let toastTimer;
         function showToast(msg) {
-            const t = document.getElementById('toast');
-            document.getElementById('toastMsg').textContent = msg;
-            t.classList.remove('hidden');
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.remove('hidden');
             clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => t.classList.add('hidden'), 2600);
+            toastTimer = setTimeout(() => toast.classList.add('hidden'), 2400);
         }
+
+        // Mobile menu
+        document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        });
+
+        // Init
+        renderProducts();
+        renderCart();
     </script>
 </body>
 </html>
